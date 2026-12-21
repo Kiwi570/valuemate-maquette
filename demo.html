@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Démo et contact : 30 minutes pour voir ValueMate</title>
+<meta name="description" content="Prenez un rendez-vous de 30 minutes, regardez une vraie conversation avec Pricie ou écrivez-nous.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://valuemate-maquette.vercel.app/demo">
+<link rel="alternate" hreflang="fr" href="https://valuemate-maquette.vercel.app/demo">
+<link rel="alternate" hreflang="en" href="https://valuemate-maquette.vercel.app/en/demo">
+<link rel="alternate" hreflang="x-default" href="https://valuemate-maquette.vercel.app/demo">
+<style>:root{--fond:#e6f2f9;--texte:#023047;--voile-fond:#023047;--ouverture-fond:#023047;--menu-fond:#023047}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gabarito';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gabarito repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#e6f2f9">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValueMate">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Démo et contact : 30 minutes pour voir ValueMate">
+<meta property="og:description" content="Prenez un rendez-vous de 30 minutes, regardez une vraie conversation avec Pricie ou écrivez-nous.">
+<meta property="og:url" content="https://valuemate-maquette.vercel.app/demo">
+<meta property="og:image" content="https://valuemate-maquette.vercel.app/assets/partage/demo-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Réserver une démo de ValueMate">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ValueMate","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://valuemate-maquette.vercel.app/","description":"Agent IA qui donne aux équipes commerciales des recommandations de prix en temps réel, selon la politique tarifaire de l’entreprise.","author":{"@type":"Organization","name":"ValueMate","email":"didier.vrignaud@valuemate.tech"}}</script>
+</head>
+<body id="haut" class="page-demo">
+<svg class="decoupes" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<clipPath id="fenetre-logo" clipPathUnits="objectBoundingBox"><path d="M0.0329,0.7389 L0.0329,0.0828 A0.0526,0.0510 0 0 1 0.0855,0.0318 L0.6184,0.0318 A0.0526,0.0510 0 0 1 0.6711,0.0828 L0.6711,0.5510 A0.0526,0.0510 0 0 1 0.6184,0.6019 L0.1941,0.6019 Z"/><path d="M0.9671,0.9682 L0.9671,0.3121 A0.0526,0.0510 0 0 0 0.9145,0.2611 L0.3816,0.2611 A0.0526,0.0510 0 0 0 0.3289,0.3121 L0.3289,0.7803 A0.0526,0.0510 0 0 0 0.3816,0.8312 L0.8059,0.8312 Z"/></clipPath>
+<clipPath id="fenetre-a" clipPathUnits="objectBoundingBox"><path d="M0.0000,1.0000 L0.0000,0.0721 A0.0825,0.0721 0 0 1 0.0825,0.0000 L0.9175,0.0000 A0.0825,0.0721 0 0 1 1.0000,0.0721 L1.0000,0.7342 A0.0825,0.0721 0 0 1 0.9175,0.8063 L0.2526,0.8063 Z"/></clipPath>
+<clipPath id="fenetre-b" clipPathUnits="objectBoundingBox"><path d="M1.0000,1.0000 L1.0000,0.0721 A0.0825,0.0721 0 0 0 0.9175,0.0000 L0.0825,0.0000 A0.0825,0.0721 0 0 0 0.0000,0.0721 L0.0000,0.7342 A0.0825,0.0721 0 0 0 0.0825,0.8063 L0.7474,0.8063 Z"/></clipPath>
+</defs></svg>
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="marque voile-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres voile-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><span data-voile-libelle>Démo et contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-objet" data-ouverture-objet><svg class="marque ouverture-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres ouverture-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+  <img class="ouverture-mot" src="/assets/images/logo-clair.svg" alt="" width="214" height="38">
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="ValueMate" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="180" height="32">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes">Qui nous sommes</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/demo" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <svg class="marque menu-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/commerciaux" class="menu-lien" data-libelle="Commerciaux">Commerciaux</a></li><li style="--i:2"><a href="/equipe-pricing" class="menu-lien" data-libelle="Équipe pricing">Équipe pricing</a></li><li style="--i:3"><a href="/qui-nous-sommes" class="menu-lien" data-libelle="Qui nous sommes">Qui nous sommes</a></li><li style="--i:4"><a href="/demo" class="menu-lien" data-libelle="Démo et contact" aria-current="page">Démo et contact</a></li></ul>
+  <p><a href="/demo" class="bouton" data-libelle="Démo et contact" aria-current="page">Planifier une démo</a></p>
+  <p class="menu-mail"><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+  <p><a class="entete-langue" href="/en/demo" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="trente conteneur" id="debut">
+  <div class="trente-texte">
+    <h1 data-anime="lignes">Trente minutes, et vous savez.</h1>
+    <p class="chapo masque-ecran-bas" data-anime style="--delai:.12s">Le meilleur moyen de vous convaincre, c’est de vous le montrer. Choisissez un créneau dans les prochains jours.</p>
+    <div class="couv-actions" data-anime style="--delai:.2s"><a class="bouton bouton--grand" href="https://calendly.com/didier-vrignaud-valuemate/30min" target="_blank" rel="noopener" data-action-principale data-survol="magnetique"><span>Choisir un créneau</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><p data-info-cle>Agenda en ligne de Didier Vrignaud</p></div>
+  </div>
+  <div class="cadran" data-cadran data-effet="trente-minutes" data-iris-centre>
+    <figure class="media cadran-photo" data-grok data-prioritaire data-boucle-css style="--cadrage:62% 66%">
+  <picture>
+    <img src="/assets/images/grok/demo-ouverture-1168.webp" srcset="/assets/images/grok/demo-ouverture-480.webp 480w, /assets/images/grok/demo-ouverture-640.webp 640w, /assets/images/grok/demo-ouverture-1168.webp 1168w" sizes="(max-width: 900px) 70vw, 40vw" alt="Un bureau clair au matin, une tasse orange fumante près d’un ordinateur fermé" width="1168" height="1460" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <svg class="cadran-svg" viewBox="0 0 400 400" aria-hidden="true"><path class="cd-t cd-d" style="--i:0" d="M200 4V28" transform="rotate(0 200 200)"/><path class="cd-t cd-d" style="--i:1" d="M200 10V22" transform="rotate(6 200 200)"/><path class="cd-t cd-d" style="--i:2" d="M200 10V22" transform="rotate(12 200 200)"/><path class="cd-t cd-d" style="--i:3" d="M200 10V22" transform="rotate(18 200 200)"/><path class="cd-t cd-d" style="--i:4" d="M200 10V22" transform="rotate(24 200 200)"/><path class="cd-t cd-d" style="--i:5" d="M200 4V28" transform="rotate(30 200 200)"/><path class="cd-t cd-d" style="--i:6" d="M200 10V22" transform="rotate(36 200 200)"/><path class="cd-t cd-d" style="--i:7" d="M200 10V22" transform="rotate(42 200 200)"/><path class="cd-t cd-d" style="--i:8" d="M200 10V22" transform="rotate(48 200 200)"/><path class="cd-t cd-d" style="--i:9" d="M200 10V22" transform="rotate(54 200 200)"/><path class="cd-t cd-d" style="--i:10" d="M200 4V28" transform="rotate(60 200 200)"/><path class="cd-t cd-d" style="--i:11" d="M200 10V22" transform="rotate(66 200 200)"/><path class="cd-t cd-d" style="--i:12" d="M200 10V22" transform="rotate(72 200 200)"/><path class="cd-t cd-d" style="--i:13" d="M200 10V22" transform="rotate(78 200 200)"/><path class="cd-t cd-d" style="--i:14" d="M200 10V22" transform="rotate(84 200 200)"/><path class="cd-t cd-d" style="--i:15" d="M200 4V28" transform="rotate(90 200 200)"/><path class="cd-t cd-d" style="--i:16" d="M200 10V22" transform="rotate(96 200 200)"/><path class="cd-t cd-d" style="--i:17" d="M200 10V22" transform="rotate(102 200 200)"/><path class="cd-t cd-d" style="--i:18" d="M200 10V22" transform="rotate(108 200 200)"/><path class="cd-t cd-d" style="--i:19" d="M200 10V22" transform="rotate(114 200 200)"/><path class="cd-t cd-d" style="--i:20" d="M200 4V28" transform="rotate(120 200 200)"/><path class="cd-t cd-d" style="--i:21" d="M200 10V22" transform="rotate(126 200 200)"/><path class="cd-t cd-d" style="--i:22" d="M200 10V22" transform="rotate(132 200 200)"/><path class="cd-t cd-d" style="--i:23" d="M200 10V22" transform="rotate(138 200 200)"/><path class="cd-t cd-d" style="--i:24" d="M200 10V22" transform="rotate(144 200 200)"/><path class="cd-t cd-d" style="--i:25" d="M200 4V28" transform="rotate(150 200 200)"/><path class="cd-t cd-d" style="--i:26" d="M200 10V22" transform="rotate(156 200 200)"/><path class="cd-t cd-d" style="--i:27" d="M200 10V22" transform="rotate(162 200 200)"/><path class="cd-t cd-d" style="--i:28" d="M200 10V22" transform="rotate(168 200 200)"/><path class="cd-t cd-d" style="--i:29" d="M200 10V22" transform="rotate(174 200 200)"/><path class="cd-t cd-d" style="--i:30" d="M200 4V28" transform="rotate(180 200 200)"/><path class="cd-t" style="--i:31" d="M200 10V22" transform="rotate(186 200 200)"/><path class="cd-t" style="--i:32" d="M200 10V22" transform="rotate(192 200 200)"/><path class="cd-t" style="--i:33" d="M200 10V22" transform="rotate(198 200 200)"/><path class="cd-t" style="--i:34" d="M200 10V22" transform="rotate(204 200 200)"/><path class="cd-t" style="--i:35" d="M200 4V28" transform="rotate(210 200 200)"/><path class="cd-t" style="--i:36" d="M200 10V22" transform="rotate(216 200 200)"/><path class="cd-t" style="--i:37" d="M200 10V22" transform="rotate(222 200 200)"/><path class="cd-t" style="--i:38" d="M200 10V22" transform="rotate(228 200 200)"/><path class="cd-t" style="--i:39" d="M200 10V22" transform="rotate(234 200 200)"/><path class="cd-t" style="--i:40" d="M200 4V28" transform="rotate(240 200 200)"/><path class="cd-t" style="--i:41" d="M200 10V22" transform="rotate(246 200 200)"/><path class="cd-t" style="--i:42" d="M200 10V22" transform="rotate(252 200 200)"/><path class="cd-t" style="--i:43" d="M200 10V22" transform="rotate(258 200 200)"/><path class="cd-t" style="--i:44" d="M200 10V22" transform="rotate(264 200 200)"/><path class="cd-t" style="--i:45" d="M200 4V28" transform="rotate(270 200 200)"/><path class="cd-t" style="--i:46" d="M200 10V22" transform="rotate(276 200 200)"/><path class="cd-t" style="--i:47" d="M200 10V22" transform="rotate(282 200 200)"/><path class="cd-t" style="--i:48" d="M200 10V22" transform="rotate(288 200 200)"/><path class="cd-t" style="--i:49" d="M200 10V22" transform="rotate(294 200 200)"/><path class="cd-t" style="--i:50" d="M200 4V28" transform="rotate(300 200 200)"/><path class="cd-t" style="--i:51" d="M200 10V22" transform="rotate(306 200 200)"/><path class="cd-t" style="--i:52" d="M200 10V22" transform="rotate(312 200 200)"/><path class="cd-t" style="--i:53" d="M200 10V22" transform="rotate(318 200 200)"/><path class="cd-t" style="--i:54" d="M200 10V22" transform="rotate(324 200 200)"/><path class="cd-t" style="--i:55" d="M200 4V28" transform="rotate(330 200 200)"/><path class="cd-t" style="--i:56" d="M200 10V22" transform="rotate(336 200 200)"/><path class="cd-t" style="--i:57" d="M200 10V22" transform="rotate(342 200 200)"/><path class="cd-t" style="--i:58" d="M200 10V22" transform="rotate(348 200 200)"/><path class="cd-t" style="--i:59" d="M200 10V22" transform="rotate(354 200 200)"/><path class="cd-aiguille" data-aiguille d="M200 200V58"/><circle cx="200" cy="200" r="11"/></svg>
+    <p class="cadran-min" aria-hidden="true"><b data-minutes>30</b> min</p>
+  </div>
+</section>
+<section class="fond-nuit video-s section" id="video">
+  <div class="conteneur">
+    <div class="video-tete"><h2 data-anime="lignes">Pas maintenant ? Écoutez Pricie.</h2><p data-anime>Une vraie conversation sur un vrai devis, en anglais.</p></div>
+    <div class="video-grille">
+      <div class="lecteur" data-lecteur data-effet="ecran-qui-s-ouvre" data-jouer>
+        <video preload="none" playsinline width="1112" height="750" poster="/assets/images/demo-affiche.webp" aria-label="Lire la vidéo, 2 min 16, en anglais"><source src="/assets/video/demo.mp4" type="video/mp4"></video>
+        <button type="button" class="lecture" data-lecture aria-label="Lire la vidéo, 2 min 16, en anglais"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M22 15v30l25-15z" fill="currentColor"/></svg></button>
+      </div>
+      <div class="chapitres"><p>Aller directement à</p><ol><li><button type="button" data-chapitre="7"><span>0:07</span><b>La rencontre</b></button></li><li><button type="button" data-chapitre="28"><span>0:28</span><b>Améliorer la marge</b></button></li><li><button type="button" data-chapitre="64"><span>1:04</span><b>La ligne oubliée</b></button></li><li><button type="button" data-chapitre="88"><span>1:28</span><b>Les devis déjà gagnés</b></button></li></ol><span class="barres chap-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i></span></div>
+    </div>
+  </div>
+</section>
+<section class="ecrire conteneur section" id="ecrire">
+  <div class="ecrire-cote">
+    <h2 data-anime="lignes">Ou écrivez-nous.</h2>
+    <p data-anime>Nous nous assurons de vous répondre rapidement.</p>
+    <div class="lettre" data-lettre data-effet="lettre-qui-s-ecrit" data-visuel data-visible aria-hidden="true"><p data-lettre-texte><span>Bonjour Didier,</span> <span data-l-nom></span> <span data-l-corps>Votre message s’écrit ici.</span></p></div>
+    <p class="ecrire-didier"><img src="/assets/images/didier-vrignaud.webp" alt="" width="170" height="170" loading="lazy"><span><b>Didier Vrignaud vous répond</b><br><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></span></p>
+  </div>
+  <form data-formulaire class="formulaire" action="#" novalidate data-l-modeles="ici {p}|de {e}|Votre message s’écrit ici.">
+    <div class="champs"><div class="champ "><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" type="text" autocomplete="given-name" required></div><div class="champ "><label for="f-nom">Nom</label><input id="f-nom" name="nom" type="text" autocomplete="family-name" required></div><div class="champ "><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div><div class="champ "><label for="f-entreprise">Entreprise</label><input id="f-entreprise" name="entreprise" type="text" autocomplete="organization" required></div><div class="champ "><label for="f-fonction">Fonction</label><input id="f-fonction" name="fonction" type="text" autocomplete="organization-title" required></div>
+    <div class="champ"><label for="f-sujet">C’est pour</label><select id="f-sujet" name="sujet"><option value="commerciaux">Mes équipes commerciales</option><option value="pricing">Mon équipe pricing</option><option value="deux" selected>Les deux</option></select></div></div>
+    <div class="champ"><label for="f-message">Votre message</label><textarea id="f-message" name="message" rows="4" required></textarea></div>
+    <p class="mention-donnees">Vos données servent uniquement à vous répondre. Politique de confidentialité : à compléter.</p>
+    <button type="submit" class="bouton">Envoyer</button>
+    <p data-message-envoi role="status" tabindex="-1" hidden></p>
+  </form>
+</section>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="ValueMate" width="214" height="38">
+      <p class="pied-phrase">Le bon prix se demande à voix haute.</p>
+      <span class="barres pied-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></span>
+    </div>
+    <nav aria-label="Le site">
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes">Qui nous sommes</a></li><li><a href="/demo" data-libelle="Démo et contact" aria-current="page">Démo et contact</a></li></ul>
+    </nav>
+    <div class="pied-club">
+      <p><b>Né au Club du Pricing</b><br>Plus de 7 000 professionnels du pricing à travers l’Europe.</p>
+      <p><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+      <p><a class="pied-haut" href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>© ValueMate</p><p>Mentions légales : à compléter</p><p>Politique de confidentialité : à compléter</p><p>Maquette. Les devis et les dialogues affichés sont des exemples.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/demo#ecrire" class="bouton bouton--contour" data-libelle="Démo et contact">Écrire</a>
+  <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+</div>
+</body>
+</html>

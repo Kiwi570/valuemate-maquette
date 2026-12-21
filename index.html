@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ValueMate : l’agent IA qui aide vos commerciaux à fixer le bon prix</title>
+<meta name="description" content="ValueMate donne à vos équipes commerciales des recommandations de prix en temps réel, selon votre politique tarifaire. +20 à 30 bps de marge en 12 mois.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://valuemate-maquette.vercel.app/">
+<link rel="alternate" hreflang="fr" href="https://valuemate-maquette.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://valuemate-maquette.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://valuemate-maquette.vercel.app/">
+<style>:root{--fond:#e6f2f9;--texte:#023047;--voile-fond:#023047;--ouverture-fond:#023047;--menu-fond:#023047}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gabarito';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gabarito repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#e6f2f9">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValueMate">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="ValueMate : l’agent IA qui aide vos commerciaux à fixer le bon prix">
+<meta property="og:description" content="ValueMate donne à vos équipes commerciales des recommandations de prix en temps réel, selon votre politique tarifaire. +20 à 30 bps de marge en 12 mois.">
+<meta property="og:url" content="https://valuemate-maquette.vercel.app/">
+<meta property="og:image" content="https://valuemate-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ValueMate, le bon prix au moment du devis">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ValueMate","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://valuemate-maquette.vercel.app/","description":"Agent IA qui donne aux équipes commerciales des recommandations de prix en temps réel, selon la politique tarifaire de l’entreprise.","author":{"@type":"Organization","name":"ValueMate","email":"didier.vrignaud@valuemate.tech"}}</script>
+</head>
+<body id="haut" class="page-accueil">
+<svg class="decoupes" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<clipPath id="fenetre-logo" clipPathUnits="objectBoundingBox"><path d="M0.0329,0.7389 L0.0329,0.0828 A0.0526,0.0510 0 0 1 0.0855,0.0318 L0.6184,0.0318 A0.0526,0.0510 0 0 1 0.6711,0.0828 L0.6711,0.5510 A0.0526,0.0510 0 0 1 0.6184,0.6019 L0.1941,0.6019 Z"/><path d="M0.9671,0.9682 L0.9671,0.3121 A0.0526,0.0510 0 0 0 0.9145,0.2611 L0.3816,0.2611 A0.0526,0.0510 0 0 0 0.3289,0.3121 L0.3289,0.7803 A0.0526,0.0510 0 0 0 0.3816,0.8312 L0.8059,0.8312 Z"/></clipPath>
+<clipPath id="fenetre-a" clipPathUnits="objectBoundingBox"><path d="M0.0000,1.0000 L0.0000,0.0721 A0.0825,0.0721 0 0 1 0.0825,0.0000 L0.9175,0.0000 A0.0825,0.0721 0 0 1 1.0000,0.0721 L1.0000,0.7342 A0.0825,0.0721 0 0 1 0.9175,0.8063 L0.2526,0.8063 Z"/></clipPath>
+<clipPath id="fenetre-b" clipPathUnits="objectBoundingBox"><path d="M1.0000,1.0000 L1.0000,0.0721 A0.0825,0.0721 0 0 0 0.9175,0.0000 L0.0825,0.0000 A0.0825,0.0721 0 0 0 0.0000,0.0721 L0.0000,0.7342 A0.0825,0.0721 0 0 0 0.0825,0.8063 L0.7474,0.8063 Z"/></clipPath>
+</defs></svg>
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="marque voile-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres voile-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-objet" data-ouverture-objet><svg class="marque ouverture-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres ouverture-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+  <img class="ouverture-mot" src="/assets/images/logo-clair.svg" alt="" width="214" height="38">
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="ValueMate" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="180" height="32">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes">Qui nous sommes</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <svg class="marque menu-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/commerciaux" class="menu-lien" data-libelle="Commerciaux">Commerciaux</a></li><li style="--i:2"><a href="/equipe-pricing" class="menu-lien" data-libelle="Équipe pricing">Équipe pricing</a></li><li style="--i:3"><a href="/qui-nous-sommes" class="menu-lien" data-libelle="Qui nous sommes">Qui nous sommes</a></li><li style="--i:4"><a href="/demo" class="menu-lien" data-libelle="Démo et contact">Démo et contact</a></li></ul>
+  <p><a href="/demo" class="bouton" data-libelle="Démo et contact">Planifier une démo</a></p>
+  <p class="menu-mail"><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+  <p><a class="entete-langue" href="/en" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero" id="debut">
+  <div class="hero-texte">
+    <h1 class="hero-titre" data-anime="gsap"><span class="hero-ligne">Le bon prix, au moment du devis.</span></h1>
+    <p class="hero-intro masque-ecran-bas">ValueMate est l’agent IA que vos équipes de vente attendaient. Vos commerciaux lui parlent, il recommande le prix qui suit votre politique tarifaire.</p>
+    <div class="hero-actions">
+      <a href="/demo" class="bouton" data-libelle="Démo et contact" data-action-principale data-survol="magnetique">Planifier une démo</a>
+      <a class="bouton bouton--contour" href="#tenez-le-micro"><svg class="icone-micro" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="17" y="6" width="14" height="24" rx="7" fill="currentColor"/><path d="M10 23a14 14 0 0 0 28 0M24 37v6M17 43h14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span>Essayer le micro</span></a>
+      <p class="hero-info" data-info-cle>30 minutes, un de ces prochains jours</p>
+    </div>
+  </div>
+  <div class="hero-logo" data-iris-centre data-hero-logo>
+    <div class="hero-ondes" data-boucle-css data-effet="voix-qui-porte" data-audit-ignorer aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i></div>
+    <div class="hero-fenetre" data-boucle-css><figure class="media hero-photo" data-grok data-prioritaire style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/accueil-ouverture-1168.webp" srcset="/assets/images/grok/accueil-ouverture-480.webp 480w, /assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-1168.webp 1168w" sizes="(max-width: 760px) 80vw, 46vw" alt="Un commercial vu de dos, assis à une table claire, un dossier orange devant lui" width="1168" height="1206" fetchpriority="high" loading="eager" decoding="sync">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure></div>
+    <svg class="marque hero-traits" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
+    <p class="hero-question">Il me demande 12 %…</p>
+    <div class="hero-reponse" data-hero-reponse data-effet="reponse-dans-le-logo" aria-hidden="true">
+      <p class="hr-face hr-face--ecoute" data-ephemere><span>Pricie écoute</span><span class="barres hr-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span></p>
+      <p class="hr-face hr-face--conseil" data-ephemere><span>Restez à</span><b>6 %</b></p>
+    </div>
+  </div>
+</section>
+<section class="fond-nuit mo" id="tenez-le-micro" data-moment data-effet="tenez-le-micro" data-masque-barre data-etat="repos">
+  <canvas class="mo-onde" data-mo-onde aria-hidden="true" data-audit-ignorer></canvas>
+  <div class="conteneur mo-cadre">
+    <div class="mo-tete">
+      <h2 data-anime="lignes">Tenez le micro.</h2>
+      <p class="mo-intro masque-ecran-bas">Réglez la remise, choisissez une question et gardez le doigt appuyé. Pricie vous répond, et le devis se corrige.</p>
+    </div>
+    <div class="mo-devis devis" data-devis data-visuel>
+      <div class="devis-haut">
+        <p class="devis-nom"><b>Devis d’exemple</b><span>Conseil et déploiement</span></p>
+        <p class="devis-chiffre devis-marge"><span>Marge</span><strong data-marge>48,7 %</strong></p>
+        <p class="devis-chiffre"><span>Prix proposé</span><strong data-total data-prix>95 920 €</strong></p>
+      </div>
+      <div class="devis-jauge" aria-hidden="true"><i data-jauge style="transform:scaleX(0.4870)"></i></div>
+      <ul class="devis-lignes">
+        <li data-ligne="associes" data-ajuste="-5"><span class="dl-nom">Consultants associés</span><em class="dl-delta" data-delta aria-hidden="true">−5 %</em><span class="dl-prix" data-montant>50 400 €</span></li><li data-ligne="consultants"><span class="dl-nom">Consultants</span><em class="dl-delta" data-delta aria-hidden="true"></em><span class="dl-prix" data-montant>27 600 €</span></li><li data-ligne="chef" data-ajuste="20"><span class="dl-nom">Chef de projet</span><em class="dl-delta" data-delta aria-hidden="true">+20 %</em><span class="dl-prix" data-montant>13 200 €</span></li><li data-ligne="deplacements"><span class="dl-nom">Déplacements</span><em class="dl-delta" data-delta aria-hidden="true"></em><span class="dl-prix" data-montant>9 000 €</span></li><li data-ligne="formation" data-ajuste="20"><span class="dl-nom">Formation</span><em class="dl-delta" data-delta aria-hidden="true">+20 %</em><span class="dl-prix" data-montant>6 000 €</span></li><li data-ligne="materiel" data-ajuste="20"><span class="dl-nom">Matériel</span><em class="dl-delta" data-delta aria-hidden="true">+20 %</em><span class="dl-prix" data-montant>2 800 €</span></li>
+        <li class="dl-frais" data-ligne="frais"><span class="dl-nom">Frais annexes</span><em class="dl-delta" data-delta aria-hidden="true">+</em><span class="dl-prix">2 400 €</span></li>
+      </ul>
+      <div class="devis-remise">
+        <label for="mo-remise">Remise accordée <output for="mo-remise" data-remise>12 %</output></label>
+        <div class="remise-piste"><input id="mo-remise" type="range" min="0" max="20" step="1" value="12" data-mo-curseur><span class="remise-limite" data-limite aria-hidden="true" style="--p:0.3"><i>Votre politique : 6 %</i></span></div>
+        <p class="devis-cout"><span>Elle vous coûte</span> <strong data-cout>− 13 080 €</strong></p>
+        <div class="pieces" data-pieces aria-hidden="true"><i class="la" style="--i:0"></i><i class="la" style="--i:1"></i><i class="la" style="--i:2"></i><i class="la" style="--i:3"></i><i class="la" style="--i:4"></i><i class="la" style="--i:5"></i><i class="la" style="--i:6"></i><i class="la" style="--i:7"></i><i class="la" style="--i:8"></i><i class="la" style="--i:9"></i><i class="la" style="--i:10"></i><i class="la" style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i></div>
+      </div>
+      <p class="devis-tampon" data-tampon data-superpose aria-hidden="true">Prêt à envoyer</p>
+    </div>
+    <div class="mo-dialogue">
+      <div class="pricie">
+        <div class="pricie-cadre" data-pricie><img src="/assets/images/pricie/pricie.webp" alt="Pricie, l’avatar animé de ValueMate" width="240" height="240"></div>
+        <p class="pricie-nom"><b>Pricie</b><span>L’agent de ValueMate</span></p>
+      </div>
+      <div class="echange" data-echange>
+        <p class="bulle bulle--moi" data-question>Est-ce que j’applique bien notre politique de prix ?</p>
+        <p class="bulle bulle--elle" data-reponse role="status">Bonjour, je suis Pricie. J’ai repéré plusieurs façons d’améliorer ce devis. Je vous aide ?</p>
+      </div>
+      <ol class="mo-sansjs"><li><b>Est-ce que j’applique bien notre politique de prix ?</b> Pas tout à fait. À 12 %, vous dépassez votre politique, qui s’arrête à 6 % pour ce devis. Je vous y ramène : vous gardez 6 540 €.</li><li><b>Puis-je améliorer ma marge sans risquer la vente ?</b> Oui. Baissez la ligne 1 de 5 % : elle est très sensible au prix. Montez trois autres lignes de 20 % : elles le sont peu. Vos chances restent les mêmes, votre marge monte.</li><li><b>Est-ce que j’ai tout prévu dans ce devis ?</b> Il manque une ligne : les frais annexes. Elle est courante sur ce type de devis. L’ajouter protège votre marge.</li></ol>
+    </div>
+    <div class="mo-choix">
+      <div class="mo-questions" role="group" aria-label="Choisissez une question" data-questions>
+        <button type="button" class="question" data-q="1" aria-pressed="true"><span>Est-ce que j’applique bien notre politique de prix ?</span></button><button type="button" class="question" data-q="2" aria-pressed="false"><span>Puis-je améliorer ma marge sans risquer la vente ?</span></button><button type="button" class="question" data-q="3" aria-pressed="false"><span>Est-ce que j’ai tout prévu dans ce devis ?</span></button>
+      </div>
+      <div class="mo-fin" data-fin>
+        <p class="mo-fin-titre" data-fin-titre>10 563 € de mieux sur ce devis</p>
+        <p class="mo-fin-texte">Trois questions, et il est prêt à partir.</p>
+        <div class="mo-fin-actions"><a href="/demo" class="bouton" data-libelle="Démo et contact">Planifier une démo</a><button type="button" class="mo-encore" data-recommencer>Recommencer</button></div>
+      </div>
+    </div>
+    <div class="mo-commande">
+      <button type="button" class="micro" data-micro aria-describedby="mo-note"><span class="micro-halo" aria-hidden="true"></span><svg class="micro-anneau" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="55" pathLength="1" data-anneau/></svg><svg class="icone-micro" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="17" y="6" width="14" height="24" rx="7" fill="currentColor"/><path d="M10 23a14 14 0 0 0 28 0M24 37v6M17 43h14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><span class="visuellement-cache">Tenez pour parler</span></button>
+      <p class="micro-consigne" data-consigne aria-hidden="true">Tenez pour parler</p>
+      <p class="mo-note" id="mo-note">Démonstration : votre micro reste éteint, rien n’est enregistré.</p>
+      <button type="button" class="pricie-voix" data-voix aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="vx" d="M15 9a4.2 4.2 0 0 1 0 6M17.6 6.4a8 8 0 0 1 0 11.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Écouter sa voix</span></button>
+    </div>
+  </div>
+  <script type="application/json" data-mo-textes>{"textes":{"r1non":"Pas tout à fait. À {d} %, vous dépassez votre politique, qui s’arrête à {l} % pour ce devis. Je vous y ramène : vous gardez {g}.","r1oui":"Oui. À {d} %, vous restez dans votre politique, qui s’arrête à {l} % pour ce devis. Tenez bon.","r2":"Oui. Baissez la ligne 1 de 5 % : elle est très sensible au prix. Montez trois autres lignes de 20 % : elles le sont peu. Vos chances restent les mêmes, votre marge monte.","r3":"Il manque une ligne : les frais annexes. Elle est courante sur ce type de devis. L’ajouter protège votre marge.","bonjour":"Bonjour, je suis Pricie. J’ai repéré plusieurs façons d’améliorer ce devis. Je vous aide ?","micro":"Tenez pour parler","ecoute":"Pricie vous écoute…","relachez":"Relâchez, elle répond","pense":"Elle regarde le devis…","parle":"Pricie répond","encore":"Question suivante : tenez le micro","reprendre":"Tenez pour recommencer","finTitre":"{g} de mieux sur ce devis","voixOn":"Couper sa voix","voixOff":"Écouter sa voix","q1":"Est-ce que j’applique bien notre politique de prix ?","q2":"Puis-je améliorer ma marge sans risquer la vente ?","q3":"Est-ce que j’ai tout prévu dans ce devis ?"},"devis":{"cout":49203,"depart":12,"limite":6,"frais":2400,"lignes":[{"id":"associes","montant":50400,"ajuste":-5},{"id":"consultants","montant":27600,"ajuste":0},{"id":"chef","montant":13200,"ajuste":20},{"id":"deplacements","montant":9000,"ajuste":0},{"id":"formation","montant":6000,"ajuste":20},{"id":"materiel","montant":2800,"ajuste":20}]}}</script>
+</section>
+<section class="constat conteneur" id="constat">
+  <div class="constat-texte">
+    <h2><span class="constat-chiffre" data-anime="lettres">83 %</span> <span class="constat-titre" data-anime="lignes">de vos devis laissent de l’argent sur la table.</span></h2>
+    <p class="chapo" data-anime>Parce que vos commerciaux manquent de recommandations prix en temps réel.</p>
+  </div>
+  <div class="constat-scene" data-cent data-effet="cent-devis" data-visuel role="img" aria-label="Cent devis : 83 laissent tomber une pièce, empilée sur la table">
+    <div class="cent-devis" aria-hidden="true"><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i><i class="tient"></i><i class="perd"></i><i class="perd"></i><i class="perd"></i></div>
+    <div class="cent-table" aria-hidden="true"><span class="pile"><b style="--k:0;--c:0"></b><b style="--k:1;--c:0"></b><b style="--k:2;--c:0"></b><b style="--k:3;--c:0"></b><b style="--k:4;--c:0"></b><b style="--k:5;--c:0"></b><b style="--k:6;--c:0"></b><b style="--k:7;--c:0"></b></span><span class="pile"><b style="--k:0;--c:1"></b><b style="--k:1;--c:1"></b><b style="--k:2;--c:1"></b><b style="--k:3;--c:1"></b><b style="--k:4;--c:1"></b><b style="--k:5;--c:1"></b><b style="--k:6;--c:1"></b><b style="--k:7;--c:1"></b></span><span class="pile"><b style="--k:0;--c:2"></b><b style="--k:1;--c:2"></b><b style="--k:2;--c:2"></b><b style="--k:3;--c:2"></b><b style="--k:4;--c:2"></b><b style="--k:5;--c:2"></b><b style="--k:6;--c:2"></b><b style="--k:7;--c:2"></b><b style="--k:8;--c:2"></b></span><span class="pile"><b style="--k:0;--c:3"></b><b style="--k:1;--c:3"></b><b style="--k:2;--c:3"></b><b style="--k:3;--c:3"></b><b style="--k:4;--c:3"></b><b style="--k:5;--c:3"></b><b style="--k:6;--c:3"></b><b style="--k:7;--c:3"></b></span><span class="pile"><b style="--k:0;--c:4"></b><b style="--k:1;--c:4"></b><b style="--k:2;--c:4"></b><b style="--k:3;--c:4"></b><b style="--k:4;--c:4"></b><b style="--k:5;--c:4"></b><b style="--k:6;--c:4"></b><b style="--k:7;--c:4"></b></span><span class="pile"><b style="--k:0;--c:5"></b><b style="--k:1;--c:5"></b><b style="--k:2;--c:5"></b><b style="--k:3;--c:5"></b><b style="--k:4;--c:5"></b><b style="--k:5;--c:5"></b><b style="--k:6;--c:5"></b><b style="--k:7;--c:5"></b><b style="--k:8;--c:5"></b></span><span class="pile"><b style="--k:0;--c:6"></b><b style="--k:1;--c:6"></b><b style="--k:2;--c:6"></b><b style="--k:3;--c:6"></b><b style="--k:4;--c:6"></b><b style="--k:5;--c:6"></b><b style="--k:6;--c:6"></b><b style="--k:7;--c:6"></b></span><span class="pile"><b style="--k:0;--c:7"></b><b style="--k:1;--c:7"></b><b style="--k:2;--c:7"></b><b style="--k:3;--c:7"></b><b style="--k:4;--c:7"></b><b style="--k:5;--c:7"></b><b style="--k:6;--c:7"></b><b style="--k:7;--c:7"></b><b style="--k:8;--c:7"></b></span><span class="pile"><b style="--k:0;--c:8"></b><b style="--k:1;--c:8"></b><b style="--k:2;--c:8"></b><b style="--k:3;--c:8"></b><b style="--k:4;--c:8"></b><b style="--k:5;--c:8"></b><b style="--k:6;--c:8"></b><b style="--k:7;--c:8"></b></span><span class="pile"><b style="--k:0;--c:9"></b><b style="--k:1;--c:9"></b><b style="--k:2;--c:9"></b><b style="--k:3;--c:9"></b><b style="--k:4;--c:9"></b><b style="--k:5;--c:9"></b><b style="--k:6;--c:9"></b><b style="--k:7;--c:9"></b></span></div>
+  </div>
+</section>
+<section class="gains conteneur" id="gains">
+  <h2 data-anime="lignes">Ce que vos équipes y gagnent.</h2>
+  <div class="gain" data-gain>
+    <p class="gain-chiffre">+20 à 30 %</p>
+    <p class="gain-texte"><b>de discipline tarifaire</b>Vos règles de prix sortent du classeur et arrivent dans les devis.</p>
+    <div class="gain-dessin gd-regles" data-effet="devis-dans-la-regle" data-visuel aria-hidden="true"><span class="gd-bande"><em>votre politique</em></span><i style="--i:0;--d:-46"></i><i style="--i:1;--d:34"></i><i style="--i:2;--d:-8"></i><i style="--i:3;--d:58"></i><i style="--i:4;--d:-62"></i><i style="--i:5;--d:12"></i><i style="--i:6;--d:-30"></i><i style="--i:7;--d:50"></i><i style="--i:8;--d:6"></i><i style="--i:9;--d:-54"></i><i style="--i:10;--d:40"></i><i style="--i:11;--d:-20"></i><i style="--i:12;--d:26"></i><i style="--i:13;--d:-38"></i></div>
+  </div>
+  <div class="gain" data-gain>
+    <p class="gain-chiffre">+20 à 30 bps</p>
+    <p class="gain-texte"><b>de marge en 12 mois</b>Un bps, c’est un centième de point. Trente, sur tout un chiffre d’affaires, cela se voit.</p>
+    <div class="gain-dessin gd-bps" data-effet="regle-bps" data-visuel aria-hidden="true"><span class="gd-zone"></span><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><em class="gd-n0">0</em><em class="gd-n20">20</em><em class="gd-n30">30</em><em class="gd-n40">40 bps</em><span class="gd-curseur"></span></div>
+  </div>
+  <div class="gain" data-gain>
+    <p class="gain-chiffre">1 à 2 jours</p>
+    <p class="gain-texte"><b>gagnés par mois</b>Moins d’heures à fouiller les tableaux de bord, plus de temps pour agir.</p>
+    <div class="gain-dessin gd-mois" data-effet="deux-jours" data-visuel aria-hidden="true"><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i class="j1"><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i class="j2"><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i><i><span></span></i></div>
+  </div>
+</section>
+<section class="fond-ciel equipes section" id="equipes">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Deux équipes, le même agent.</h2>
+    <div class="portes" data-portes>
+      <a class="porte porte--ventes" href="/commerciaux" data-libelle="Commerciaux">
+        <span class="porte-tete"><small>Pendant la cotation</small><strong>Vos commerciaux</strong><span class="porte-texte">Ils préparent un devis. Ils posent leur question, la recommandation arrive tout de suite.</span></span>
+        <span class="porte-scene ps-ventes" data-effet="question-reponse" data-visuel aria-hidden="true"><em class="ps-moi">Je peux descendre jusqu’où ?</em><em class="ps-elle">Jusqu’à 6 %. Pas plus.</em></span>
+        <span class="porte-fleche"><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="porte porte--pricing" href="/equipe-pricing" data-libelle="Équipe pricing">
+        <span class="porte-tete"><small>Chaque mois</small><strong>Votre équipe pricing</strong><span class="porte-texte">Elle a trop de tableaux de bord, et il faut recommencer tous les mois. ValueMate en fait la synthèse.</span></span>
+        <span class="porte-scene ps-pricing" data-effet="graphiques-en-phrases" data-visuel aria-hidden="true"><em style="--i:0"><span class="psb"><i style="--h:34%"></i><i style="--h:58%"></i><i style="--h:46%"></i><i style="--h:80%"></i><i style="--h:66%"></i><i style="--h:96%"></i></span><span class="pst">Ventes : +5 %</span></em><em style="--i:1"><span class="psb"><i style="--h:70%"></i><i style="--h:44%"></i><i style="--h:88%"></i><i style="--h:60%"></i><i style="--h:92%"></i><i style="--h:74%"></i></span><span class="pst">Profit : +9 %</span></em><em style="--i:2"><span class="psb"><i style="--h:92%"></i><i style="--h:78%"></i><i style="--h:70%"></i><i style="--h:56%"></i><i style="--h:48%"></i><i style="--h:30%"></i></span><span class="pst">Une région ralentit</span></em></span>
+        <span class="porte-fleche"><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="outils conteneur section" id="outils">
+  <div class="outils-tete"><h2 data-anime="lignes">ValueMate se branche sur ce que vous avez.</h2><p class="chapo" data-anime>Vos outils restent en place. ValueMate en est l’extension.</p></div>
+  <div class="branchement" data-branchement data-effet="sources-qui-se-branchent">
+    <svg class="cables" data-cables aria-hidden="true"></svg>
+    <ul class="sources"><li class="source" data-source><b>Votre CRM</b><span>Salesforce, HubSpot, monday.com, Copper, Airtable, Notion</span><i class="prise" aria-hidden="true"></i></li><li class="source" data-source><b>Votre BI</b><span>Power BI, Tableau, Looker, QlikView, Domo</span><i class="prise" aria-hidden="true"></i></li><li class="source" data-source><b>Votre logiciel de pricing</b><span>Vendavo, Pricefx, PROS, Zilliant, Syncron, Open Pricer, Vistex et d’autres</span><i class="prise" aria-hidden="true"></i></li><li class="source" data-source><b>Vos fichiers Excel</b><span>Vos transactions ou vos devis passés suffisent pour commencer.</span><i class="prise" aria-hidden="true"></i></li><li class="source" data-source><b>Rien de tout cela ?</b><span>Nous écrivons avec vous sa description de poste, et ValueMate travaille sans données.</span><i class="prise" aria-hidden="true"></i></li></ul>
+    <div class="centrale" data-centrale data-visuel aria-hidden="true"><svg class="marque centrale-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres centrale-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+  </div>
+</section>
+<section class="fond-nuit demarche section" id="demarche">
+  <div class="conteneur demarche-grille">
+    <div>
+      <h2 data-anime="lignes">Avant de commencer, elle a sa fiche de poste.</h2>
+      <ol class="etapes" data-etapes><li data-etape><b>Un atelier avec vous</b><span>Nos experts pricing adaptent ValueMate à vos besoins.</span></li><li data-etape><b>Vos règles, vos modèles</b><span>Politique de prix, sources de données, modèles de documents.</span></li><li data-etape><b>Un essai</b><span>Nous testons et apprenons, avec vous ou vos utilisateurs de test.</span></li><li data-etape><b>Toute l’équipe</b><span>La mise en œuvre à grande échelle, une fois que tout est juste.</span></li></ol>
+      <p class="demarche-club">Besoin de plus d’aide sur vos prix ? Nos partenaires du Club du Pricing peuvent se joindre à nous.</p>
+    </div>
+    <div class="demarche-visuel">
+      <figure class="media demarche-photo" data-grok data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/accueil-atelier-1168.webp" srcset="/assets/images/grok/accueil-atelier-480.webp 480w, /assets/images/grok/accueil-atelier-640.webp 640w, /assets/images/grok/accueil-atelier-1168.webp 1168w" sizes="(max-width: 900px) 100vw, 46vw" alt="Une table d’atelier couverte de fiches vierges bleues, blanches et orange" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="fiche" data-fiche data-effet="fiche-de-poste">
+        <p class="fiche-tete"><img src="/assets/images/pricie/pricie.webp" alt="" width="240" height="240" loading="lazy"><span><small>Fiche de poste</small><b>Pricie, agent ValueMate</b></span></p>
+        <dl><div data-champ><dt>Mission</dt><dd><span>Aider chaque commercial à fixer le bon prix</span></dd></div><div data-champ><dt>Règles</dt><dd><span>Votre politique tarifaire, vos modèles</span></dd></div><div data-champ><dt>Période d’essai</dt><dd><span>Avec vos utilisateurs de test</span></dd></div><div data-champ><dt>Prise de poste</dt><dd><span>Toutes vos équipes de vente</span></dd></div></dl>
+        <p class="fiche-tampon" data-fiche-tampon data-superpose aria-hidden="true">Bienvenue</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq conteneur section" id="questions">
+  <h2 data-anime="lignes">Vos questions, crêpes comprises.</h2>
+  <div class="faq-liste" data-faq data-anime="cascade"><details class="faq-item"><summary><span>ValueMate remplace-t-il mon logiciel de tarification ?</span><i aria-hidden="true"></i></summary><div class="faq-corps"><div><p>Non. Votre logiciel reste essentiel pour produire les recommandations que vous avez définies. ValueMate aide vos équipes commerciales à les comprendre et à les appliquer plus souvent. Sans logiciel, il relaie la politique tarifaire que vous avez fixée, ou apporte à vos commerciaux leurs premiers repères de prix.</p></div></div></details><details class="faq-item"><summary><span>Peut-il fonctionner sans source de données fiable ?</span><i aria-hidden="true"></i></summary><div class="faq-corps"><div><p>Oui. Des fichiers Excel de transactions ou de devis passés lui suffisent pour comprendre comment vos clients acceptent vos prix. Et si vous n’en avez pas, nos experts écrivent avec vous sa description de poste, pour que ses recommandations soient utiles même sans données.</p></div></div></details><details class="faq-item"><summary><span>Nous accompagnez-vous sur le pricing ?</span><i aria-hidden="true"></i></summary><div class="faq-corps"><div><p>Oui. Nous sommes des experts en tarification, avec une expérience opérationnelle et de conseil. Nous commençons toujours par un atelier. S’il vous faut davantage, nous vous aidons directement ou avec nos partenaires du Club du Pricing.</p></div></div></details><details class="faq-item"><summary><span>Sera-t-il adapté à nos besoins ?</span><i aria-hidden="true"></i></summary><div class="faq-corps"><div><p>Oui. Après l’atelier, ValueMate est personnalisé, puis testé avec vous ou vos utilisateurs de test, avant d’être mis en œuvre à grande échelle.</p></div></div></details><details class="faq-item" data-crepe><summary><span>ValueMate peut-il nous faire des crêpes ?</span><i aria-hidden="true"></i></summary><div class="faq-corps"><div><p>Très bonne remarque, merci de la poser ! Pas pour le moment. Mais qui sait ce que l’IA saura faire demain…</p><svg class="crepe " viewBox="0 0 320 200" data-effet="crepe-qui-saute" aria-hidden="true"><rect x="196" y="140" width="118" height="17" rx="8.5" transform="rotate(-9 200 148)" fill="#023047"/><path d="M24 134h194l-13 32q-5 11-16 11H53q-11 0-16-11z" fill="#023047"/><g class="crepe-vol"><g class="crepe-tour"><ellipse cx="121" cy="132" rx="84" ry="13" fill="#e79b00"/><ellipse cx="121" cy="128" rx="84" ry="12" fill="#ffb703"/><ellipse cx="96" cy="127" rx="14" ry="3" fill="#fb8500"/><ellipse cx="142" cy="130" rx="20" ry="3.4" fill="#fb8500"/><ellipse cx="120" cy="122" rx="9" ry="2" fill="#fb8500"/></g></g></svg></div></div></details></div>
+</section>
+<section class="appel" id="rendez-vous-accueil">
+  <figure class="media appel-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%;--cadrage-mobile:88% 50%">
+  <picture>
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w" sizes="100vw" alt="Deux fauteuils vides, un bleu et un orange, face à face autour d’une petite table" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="appel-texte">
+    <h2 data-anime="lignes">Le plus simple, c’est de vous le montrer.</h2>
+    <p class="chapo" data-anime>Trente minutes, un de ces prochains jours.</p>
+    <a class="bouton bouton--grand" href="https://calendly.com/didier-vrignaud-valuemate/30min" target="_blank" rel="noopener" data-survol="magnetique"><span>Planifier une démo</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="ValueMate" width="214" height="38">
+      <p class="pied-phrase">Le bon prix se demande à voix haute.</p>
+      <span class="barres pied-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></span>
+    </div>
+    <nav aria-label="Le site">
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes">Qui nous sommes</a></li><li><a href="/demo" data-libelle="Démo et contact">Démo et contact</a></li></ul>
+    </nav>
+    <div class="pied-club">
+      <p><b>Né au Club du Pricing</b><br>Plus de 7 000 professionnels du pricing à travers l’Europe.</p>
+      <p><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+      <p><a class="pied-haut" href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>© ValueMate</p><p>Mentions légales : à compléter</p><p>Politique de confidentialité : à compléter</p><p>Maquette. Les devis et les dialogues affichés sont des exemples.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/demo#ecrire" class="bouton bouton--contour" data-libelle="Démo et contact">Écrire</a>
+  <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+</div>
+</body>
+</html>

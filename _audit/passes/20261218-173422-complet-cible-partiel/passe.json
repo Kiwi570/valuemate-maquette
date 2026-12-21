@@ -1,0 +1,17 @@
+{
+ "id": "20261218-173422-complet-cible-partiel",
+ "date": "2026-12-18T16:36:51.482Z",
+ "date_locale": "2026-12-18T17:36:51+01:00",
+ "niveau": "complet",
+ "pages": "/,/en",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

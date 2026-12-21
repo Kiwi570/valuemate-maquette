@@ -1,0 +1,17 @@
+{
+ "id": "20261218-172505-complet-cible-partiel",
+ "date": "2026-12-18T16:29:15.275Z",
+ "date_locale": "2026-12-18T17:29:15+01:00",
+ "niveau": "complet",
+ "pages": "/,/en,/qui-nous-sommes,/en/qui-nous-sommes",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

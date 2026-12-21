@@ -1,0 +1,12 @@
+{
+  "note": "Devis de la vidéo de démonstration du client : total 109 000, marge 54,86 %, remise 0. Les montants des trois profils sont la somme des douze semaines affichées. Limite de remise (6 %), lignes ajustées et montant des frais annexes : exemple.",
+  "cout": 49203, "depart": 12, "limite": 6, "frais": 2400,
+  "lignes": [
+    { "id": "associes", "nom": { "fr": "Consultants associés", "en": "Associate consultants" }, "montant": 50400, "ajuste": -5 },
+    { "id": "consultants", "nom": { "fr": "Consultants", "en": "Consultants" }, "montant": 27600 },
+    { "id": "chef", "nom": { "fr": "Chef de projet", "en": "Project manager" }, "montant": 13200, "ajuste": 20 },
+    { "id": "deplacements", "nom": { "fr": "Déplacements", "en": "Pre-paid travel" }, "montant": 9000 },
+    { "id": "formation", "nom": { "fr": "Formation", "en": "Training" }, "montant": 6000, "ajuste": 20 },
+    { "id": "materiel", "nom": { "fr": "Matériel", "en": "Hardware" }, "montant": 2800, "ajuste": 20 }
+  ]
+}

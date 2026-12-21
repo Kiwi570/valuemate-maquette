@@ -1,0 +1,15 @@
+{
+  "nom": "ValueMate",
+  "adresse": "https://valuemate-maquette.vercel.app",
+  "siteActuel": "www.valuemate.tech",
+  "version": 1,
+  "langues": ["fr", "en"],
+  "navigation": ["accueil", "commerciaux", "equipe-pricing", "qui-nous-sommes", "demo"],
+  "actionEntete": { "page": "demo" },
+  "couleurs": { "fond": "#e6f2f9", "texte": "#023047", "voile": "#023047", "ouverture": "#023047", "menu": "#023047", "theme": "#e6f2f9" },
+  "formeVoile": "iris",
+  "contact": { "email": "didier.vrignaud@valuemate.tech" },
+  "polices": ["/assets/polices/gabarito.woff2", "/assets/polices/instrument-sans.woff2"],
+  "imagePartage": "grok/accueil-ouverture-1168.webp",
+  "curseur": false
+}

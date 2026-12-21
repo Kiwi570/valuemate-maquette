@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qui nous sommes : des experts du pricing et de l’IA | ValueMate</title>
+<meta name="description" content="ValueMate est né au Club du Pricing, qui rassemble plus de 7 000 professionnels en Europe, avec des experts en intelligence artificielle.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://valuemate-maquette.vercel.app/qui-nous-sommes">
+<link rel="alternate" hreflang="fr" href="https://valuemate-maquette.vercel.app/qui-nous-sommes">
+<link rel="alternate" hreflang="en" href="https://valuemate-maquette.vercel.app/en/qui-nous-sommes">
+<link rel="alternate" hreflang="x-default" href="https://valuemate-maquette.vercel.app/qui-nous-sommes">
+<style>:root{--fond:#e6f2f9;--texte:#023047;--voile-fond:#023047;--ouverture-fond:#023047;--menu-fond:#023047}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gabarito';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gabarito repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#e6f2f9">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValueMate">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Qui nous sommes : des experts du pricing et de l’IA | ValueMate">
+<meta property="og:description" content="ValueMate est né au Club du Pricing, qui rassemble plus de 7 000 professionnels en Europe, avec des experts en intelligence artificielle.">
+<meta property="og:url" content="https://valuemate-maquette.vercel.app/qui-nous-sommes">
+<meta property="og:image" content="https://valuemate-maquette.vercel.app/assets/partage/qui-nous-sommes-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’équipe ValueMate et le Club du Pricing">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ValueMate","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://valuemate-maquette.vercel.app/","description":"Agent IA qui donne aux équipes commerciales des recommandations de prix en temps réel, selon la politique tarifaire de l’entreprise.","author":{"@type":"Organization","name":"ValueMate","email":"didier.vrignaud@valuemate.tech"}}</script>
+</head>
+<body id="haut" class="page-qui-nous-sommes">
+<svg class="decoupes" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<clipPath id="fenetre-logo" clipPathUnits="objectBoundingBox"><path d="M0.0329,0.7389 L0.0329,0.0828 A0.0526,0.0510 0 0 1 0.0855,0.0318 L0.6184,0.0318 A0.0526,0.0510 0 0 1 0.6711,0.0828 L0.6711,0.5510 A0.0526,0.0510 0 0 1 0.6184,0.6019 L0.1941,0.6019 Z"/><path d="M0.9671,0.9682 L0.9671,0.3121 A0.0526,0.0510 0 0 0 0.9145,0.2611 L0.3816,0.2611 A0.0526,0.0510 0 0 0 0.3289,0.3121 L0.3289,0.7803 A0.0526,0.0510 0 0 0 0.3816,0.8312 L0.8059,0.8312 Z"/></clipPath>
+<clipPath id="fenetre-a" clipPathUnits="objectBoundingBox"><path d="M0.0000,1.0000 L0.0000,0.0721 A0.0825,0.0721 0 0 1 0.0825,0.0000 L0.9175,0.0000 A0.0825,0.0721 0 0 1 1.0000,0.0721 L1.0000,0.7342 A0.0825,0.0721 0 0 1 0.9175,0.8063 L0.2526,0.8063 Z"/></clipPath>
+<clipPath id="fenetre-b" clipPathUnits="objectBoundingBox"><path d="M1.0000,1.0000 L1.0000,0.0721 A0.0825,0.0721 0 0 0 0.9175,0.0000 L0.0825,0.0000 A0.0825,0.0721 0 0 0 0.0000,0.0721 L0.0000,0.7342 A0.0825,0.0721 0 0 0 0.0825,0.8063 L0.7474,0.8063 Z"/></clipPath>
+</defs></svg>
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="marque voile-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres voile-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><span data-voile-libelle>Qui nous sommes</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-objet" data-ouverture-objet><svg class="marque ouverture-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres ouverture-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+  <img class="ouverture-mot" src="/assets/images/logo-clair.svg" alt="" width="214" height="38">
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="ValueMate" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="180" height="32">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes" aria-current="page">Qui nous sommes</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/en/qui-nous-sommes" hreflang="en" lang="en" data-langue="en" aria-label="English version">en</a>
+      <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <svg class="marque menu-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/commerciaux" class="menu-lien" data-libelle="Commerciaux">Commerciaux</a></li><li style="--i:2"><a href="/equipe-pricing" class="menu-lien" data-libelle="Équipe pricing">Équipe pricing</a></li><li style="--i:3"><a href="/qui-nous-sommes" class="menu-lien" data-libelle="Qui nous sommes" aria-current="page">Qui nous sommes</a></li><li style="--i:4"><a href="/demo" class="menu-lien" data-libelle="Démo et contact">Démo et contact</a></li></ul>
+  <p><a href="/demo" class="bouton" data-libelle="Démo et contact">Planifier une démo</a></p>
+  <p class="menu-mail"><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+  <p><a class="entete-langue" href="/en/qui-nous-sommes" hreflang="en" lang="en" data-langue="en">English version</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="fond-nuit points-s" id="debut">
+  <canvas class="points" data-points data-effet="sept-mille-points" data-iris-centre data-visuel role="img" aria-label="7 000 points, un par membre du Club, réunis dans le logo ValueMate"></canvas>
+  <div class="conteneur points-texte">
+    <h1 data-anime="lignes">Le pricing échoue rarement sur le papier.</h1>
+    <p class="chapo masque-ecran-bas" data-anime style="--delai:.12s">Il échoue à la mise en œuvre. Au Club du Pricing, nous l’avons constaté sur la très grande majorité des projets. ValueMate est né de là.</p>
+    <div class="couv-actions" data-anime style="--delai:.2s"><a class="bouton" href="#equipe" data-action-principale>Rencontrer l’équipe</a><p data-info-cle>Plus de 7 000 professionnels du pricing en Europe</p></div>
+  </div>
+</section>
+<section class="alliance conteneur section" id="alliance">
+  <h2 data-anime="lignes">Deux métiers se parlent.</h2>
+  <div class="deux-bulles" data-deux-bulles data-effet="deux-bulles" data-visuel>
+    <div class="db db-a"><h3>Le pricing</h3><p>Des méthodologies de tarification de pointe, une expérience opérationnelle et de conseil.</p></div>
+    <div class="db db-b"><h3>L’intelligence artificielle</h3><p>Des experts qui apportent les derniers avancements de l’IA.</p></div>
+    <div class="db-centre" data-superpose aria-hidden="true"><span class="barres " aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><b>ValueMate</b></div>
+  </div>
+</section>
+<section class="fond-ciel gens section" id="equipe">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Ceux qui vous répondent.</h2>
+    <ul class="gens-liste" data-anime="cascade">
+      <li><img src="/assets/images/malik-rajan.webp" alt="Malik Rajan" width="170" height="170" loading="lazy"><span class="gens-nom">Malik Rajan</span><span class="gens-role">Fondateur</span><span class="gens-lien"><a class="lien-fleche" href="https://calendly.com/didier-vrignaud-valuemate/30min" target="_blank" rel="noopener"><span>Prendre rendez-vous</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span></li>
+      <li><img src="/assets/images/didier-vrignaud.webp" alt="Didier Vrignaud" width="170" height="170" loading="lazy"><span class="gens-nom">Didier Vrignaud</span><span class="gens-role">Chief Solution Officer</span><span class="gens-lien"><a href="/demo#ecrire" class="lien-fleche" data-libelle="Démo et contact"><span>Lui écrire</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span></li>
+      <li><img src="/assets/images/pricie/pricie.webp" alt="Pricie" width="240" height="240" loading="lazy"><span class="gens-nom">Pricie</span><span class="gens-role">L’agent de ValueMate</span><span class="gens-lien"><a href="/#tenez-le-micro" class="lien-fleche" data-libelle="Accueil"><span>Lui parler</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span></li>
+    </ul>
+  </div>
+</section>
+<section class="club conteneur section" id="club">
+  <figure class="media club-photo" data-grok data-fx="parallaxe" style="--cadrage:80% 50%">
+  <picture>
+    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w" sizes="(max-width: 900px) 100vw, 56vw" alt="Deux fauteuils vides, un bleu et un orange, face à face autour d’une petite table" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="club-texte">
+    <h2 data-anime="lignes">Le Club du Pricing</h2>
+    <p class="chapo" data-anime>ValueMate est né ici, parmi plus de 7 000 professionnels du pricing à travers l’Europe. Leurs experts peuvent rejoindre votre projet quand vous en avez besoin.</p>
+    <p><a class="bouton bouton--nuit" href="http://www.club-pricing-france.com" target="_blank" rel="noopener"><span>Visiter le site du Club</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="ValueMate" width="214" height="38">
+      <p class="pied-phrase">Le bon prix se demande à voix haute.</p>
+      <span class="barres pied-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></span>
+    </div>
+    <nav aria-label="Le site">
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes" aria-current="page">Qui nous sommes</a></li><li><a href="/demo" data-libelle="Démo et contact">Démo et contact</a></li></ul>
+    </nav>
+    <div class="pied-club">
+      <p><b>Né au Club du Pricing</b><br>Plus de 7 000 professionnels du pricing à travers l’Europe.</p>
+      <p><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+      <p><a class="pied-haut" href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>© ValueMate</p><p>Mentions légales : à compléter</p><p>Politique de confidentialité : à compléter</p><p>Maquette. Les devis et les dialogues affichés sont des exemples.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/demo#ecrire" class="bouton bouton--contour" data-libelle="Démo et contact">Écrire</a>
+  <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+</div>
+</body>
+</html>

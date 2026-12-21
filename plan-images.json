@@ -1,0 +1,91 @@
+[
+ {
+  "source": "recu/grok/accueil-ouverture-net.jpg",
+  "nom": "grok/accueil-ouverture",
+  "role": "carte-service",
+  "ratio": "304:314",
+  "mobile": false,
+  "page": "Accueil",
+  "emplacement": "Ouverture, dans la grande bulle du logo",
+  "priorite": "Indispensable",
+  "alt": "Un commercial vu de dos, assis à une table claire, un dossier orange devant lui",
+  "consigne_scene": "Over-the-shoulder view of a salesperson in a navy jacket seen strictly from behind, sitting at a pale wooden table opposite a client who is completely out of focus in the background, a closed vivid orange folder lying on the table between them, pale sky-blue wall, the moment just before an answer is given, square composition, subject slightly right of centre.",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/grok/commerciaux-ouverture.jpg",
+  "source_mobile": "recu/grok/commerciaux-ouverture-mobile.jpg",
+  "nom": "grok/commerciaux-ouverture",
+  "role": "ouverture",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "Commerciaux",
+  "emplacement": "Ouverture plein cadre",
+  "priorite": "Indispensable",
+  "alt": "Une commerciale vue de dos traverse un hall vitré, un porte-documents orange sous le bras",
+  "consigne_scene": "A saleswoman in a navy coat seen strictly from behind, walking through a tall bright glass lobby towards a meeting, a slim vivid orange folder under her arm, long soft morning shadows on a pale floor, pale blue sky behind the glass, she stands in the right third of the frame.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/commerciaux-voix.jpg",
+  "nom": "grok/commerciaux-voix",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "mobile": false,
+  "page": "Commerciaux",
+  "emplacement": "Entre deux rendez-vous",
+  "priorite": "Conseillée",
+  "alt": "Un homme vu de trois quarts arrière, près d’une fenêtre, parle à son téléphone tenu devant lui",
+  "consigne_scene": "A man in a light blue shirt seen from behind and slightly to the side, standing by a tall window in a quiet office corridor between two meetings, speaking towards a plain phone he holds flat in front of him, the phone seen from its plain back, a vivid orange notebook under his other arm, blurred pale blue sky outside.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-atelier.jpg",
+  "nom": "grok/accueil-atelier",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "mobile": false,
+  "page": "Accueil",
+  "emplacement": "La démarche, l’atelier de départ",
+  "priorite": "Indispensable",
+  "alt": "Une table d’atelier vue de dessus, couverte de fiches vierges bleues, blanches et orange",
+  "consigne_scene": "Top-down view of a pale wooden workshop table, blank sky-blue and white paper cards arranged in neat rows, one single vivid orange blank card placed among them, two pencils, a glass of water casting a soft caustic shadow, the sleeves of two people entering from opposite edges of the frame.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-appel.jpg",
+  "nom": "grok/accueil-appel",
+  "role": "section-fond",
+  "mobile": false,
+  "zone_texte": "gauche",
+  "page": "Accueil",
+  "emplacement": "Grand appel final",
+  "priorite": "Conseillée",
+  "alt": "Deux chaises vides de part et d’autre d’une petite table, près d’une grande fenêtre",
+  "consigne_scene": "Two empty chairs, one navy and one vivid orange, facing each other across a small round pale wooden table with two glasses of water, next to a large window with a clear pale blue sky, as if a short conversation were about to begin, chairs in the right half of the frame, the left half is a plain pale sky-blue wall.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/demo-ouverture.jpg",
+  "nom": "grok/demo-ouverture",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "mobile": false,
+  "page": "Démo et contact",
+  "emplacement": "Ouverture, à droite du rendez-vous",
+  "priorite": "Conseillée",
+  "alt": "Un bureau clair au matin, une tasse orange posée près d’un ordinateur fermé",
+  "consigne_scene": "A tidy pale wooden desk in front of a pale sky-blue wall, a closed plain laptop, a vivid orange coffee cup with a thin curl of steam, a plain navy notebook, soft diagonal window light, portrait composition with the objects in the lower half.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/site/logo.png",
+  "nom": "logo-valuemate",
+  "role": "logo",
+  "alt": "ValueMate"
+ }
+]

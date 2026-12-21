@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page introuvable | ValueMate</title>
+<meta name="description" content="Cette page n’existe pas ou plus.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://valuemate-maquette.vercel.app/404">
+<style>:root{--fond:#e6f2f9;--texte:#023047;--voile-fond:#023047;--ouverture-fond:#023047;--menu-fond:#023047}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gabarito';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gabarito repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#e6f2f9">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValueMate">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Page introuvable | ValueMate">
+<meta property="og:description" content="Cette page n’existe pas ou plus.">
+<meta property="og:url" content="https://valuemate-maquette.vercel.app/404">
+<meta property="og:image" content="https://valuemate-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ValueMate, le bon prix au moment du devis">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ValueMate","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://valuemate-maquette.vercel.app/","description":"Agent IA qui donne aux équipes commerciales des recommandations de prix en temps réel, selon la politique tarifaire de l’entreprise.","author":{"@type":"Organization","name":"ValueMate","email":"didier.vrignaud@valuemate.tech"}}</script>
+</head>
+<body id="haut" class="page-404">
+<svg class="decoupes" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<clipPath id="fenetre-logo" clipPathUnits="objectBoundingBox"><path d="M0.0329,0.7389 L0.0329,0.0828 A0.0526,0.0510 0 0 1 0.0855,0.0318 L0.6184,0.0318 A0.0526,0.0510 0 0 1 0.6711,0.0828 L0.6711,0.5510 A0.0526,0.0510 0 0 1 0.6184,0.6019 L0.1941,0.6019 Z"/><path d="M0.9671,0.9682 L0.9671,0.3121 A0.0526,0.0510 0 0 0 0.9145,0.2611 L0.3816,0.2611 A0.0526,0.0510 0 0 0 0.3289,0.3121 L0.3289,0.7803 A0.0526,0.0510 0 0 0 0.3816,0.8312 L0.8059,0.8312 Z"/></clipPath>
+<clipPath id="fenetre-a" clipPathUnits="objectBoundingBox"><path d="M0.0000,1.0000 L0.0000,0.0721 A0.0825,0.0721 0 0 1 0.0825,0.0000 L0.9175,0.0000 A0.0825,0.0721 0 0 1 1.0000,0.0721 L1.0000,0.7342 A0.0825,0.0721 0 0 1 0.9175,0.8063 L0.2526,0.8063 Z"/></clipPath>
+<clipPath id="fenetre-b" clipPathUnits="objectBoundingBox"><path d="M1.0000,1.0000 L1.0000,0.0721 A0.0825,0.0721 0 0 0 0.9175,0.0000 L0.0825,0.0000 A0.0825,0.0721 0 0 0 0.0000,0.0721 L0.0000,0.7342 A0.0825,0.0721 0 0 0 0.0825,0.8063 L0.7474,0.8063 Z"/></clipPath>
+</defs></svg>
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="marque voile-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres voile-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><span data-voile-libelle>Page introuvable</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-objet" data-ouverture-objet><svg class="marque ouverture-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres ouverture-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+  <img class="ouverture-mot" src="/assets/images/logo-clair.svg" alt="" width="214" height="38">
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="ValueMate" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="180" height="32">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes">Qui nous sommes</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <svg class="marque menu-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/commerciaux" class="menu-lien" data-libelle="Commerciaux">Commerciaux</a></li><li style="--i:2"><a href="/equipe-pricing" class="menu-lien" data-libelle="Équipe pricing">Équipe pricing</a></li><li style="--i:3"><a href="/qui-nous-sommes" class="menu-lien" data-libelle="Qui nous sommes">Qui nous sommes</a></li><li style="--i:4"><a href="/demo" class="menu-lien" data-libelle="Démo et contact">Démo et contact</a></li></ul>
+  <p><a href="/demo" class="bouton" data-libelle="Démo et contact">Planifier une démo</a></p>
+  <p class="menu-mail"><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="perdue fond-ciel" id="debut">
+  <div class="conteneur perdue-grille">
+    <div>
+      <h1 data-anime="lignes">Cette page est partie faire des crêpes.</h1>
+      <p class="chapo" data-anime data-info-cle>L’adresse n’existe pas, ou plus. Le bon prix, lui, est toujours là.</p>
+      <p class="couv-actions"><a href="/" class="bouton" data-libelle="Accueil" data-action-principale>Revenir à l’accueil</a><button type="button" class="bouton bouton--contour" data-sauter>Faire sauter la crêpe</button></p>
+    </div>
+    <div class="perdue-crepe" data-perdue data-iris-centre data-visuel><svg class="crepe crepe--grande" viewBox="0 0 320 200" data-effet="crepe-qui-saute" aria-hidden="true"><rect x="196" y="140" width="118" height="17" rx="8.5" transform="rotate(-9 200 148)" fill="#023047"/><path d="M24 134h194l-13 32q-5 11-16 11H53q-11 0-16-11z" fill="#023047"/><g class="crepe-vol"><g class="crepe-tour"><ellipse cx="121" cy="132" rx="84" ry="13" fill="#e79b00"/><ellipse cx="121" cy="128" rx="84" ry="12" fill="#ffb703"/><ellipse cx="96" cy="127" rx="14" ry="3" fill="#fb8500"/><ellipse cx="142" cy="130" rx="20" ry="3.4" fill="#fb8500"/><ellipse cx="120" cy="122" rx="9" ry="2" fill="#fb8500"/></g></g></svg></div>
+  </div>
+</section>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="ValueMate" width="214" height="38">
+      <p class="pied-phrase">Le bon prix se demande à voix haute.</p>
+      <span class="barres pied-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></span>
+    </div>
+    <nav aria-label="Le site">
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/commerciaux" data-libelle="Commerciaux">Commerciaux</a></li><li><a href="/equipe-pricing" data-libelle="Équipe pricing">Équipe pricing</a></li><li><a href="/qui-nous-sommes" data-libelle="Qui nous sommes">Qui nous sommes</a></li><li><a href="/demo" data-libelle="Démo et contact">Démo et contact</a></li></ul>
+    </nav>
+    <div class="pied-club">
+      <p><b>Né au Club du Pricing</b><br>Plus de 7 000 professionnels du pricing à travers l’Europe.</p>
+      <p><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+      <p><a class="pied-haut" href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>© ValueMate</p><p>Mentions légales : à compléter</p><p>Politique de confidentialité : à compléter</p><p>Maquette. Les devis et les dialogues affichés sont des exemples.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/demo#ecrire" class="bouton bouton--contour" data-libelle="Démo et contact">Écrire</a>
+  <a class="bouton" href="/demo" data-libelle="Démo et contact">Planifier une démo</a>
+</div>
+</body>
+</html>

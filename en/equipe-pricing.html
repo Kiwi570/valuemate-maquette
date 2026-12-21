@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For your pricing team: your dashboards in three sentences | ValueMate</title>
+<meta name="description" content="ValueMate sums up your dashboards, writes the synthesis in your PowerPoint template and answers your questions. 1 day saved per month.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://valuemate-maquette.vercel.app/en/equipe-pricing">
+<link rel="alternate" hreflang="fr" href="https://valuemate-maquette.vercel.app/equipe-pricing">
+<link rel="alternate" hreflang="en" href="https://valuemate-maquette.vercel.app/en/equipe-pricing">
+<link rel="alternate" hreflang="x-default" href="https://valuemate-maquette.vercel.app/equipe-pricing">
+<style>:root{--fond:#e6f2f9;--texte:#023047;--voile-fond:#023047;--ouverture-fond:#023047;--menu-fond:#023047}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Gabarito';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gabarito repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#e6f2f9">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ValueMate">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="For your pricing team: your dashboards in three sentences | ValueMate">
+<meta property="og:description" content="ValueMate sums up your dashboards, writes the synthesis in your PowerPoint template and answers your questions. 1 day saved per month.">
+<meta property="og:url" content="https://valuemate-maquette.vercel.app/en/equipe-pricing">
+<meta property="og:image" content="https://valuemate-maquette.vercel.app/assets/partage/equipe-pricing-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ValueMate for pricing teams">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ValueMate","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://valuemate-maquette.vercel.app/","description":"AI agent that gives sales teams real-time pricing recommendations, based on the company’s pricing policy.","author":{"@type":"Organization","name":"ValueMate","email":"didier.vrignaud@valuemate.tech"}}</script>
+</head>
+<body id="haut" class="page-equipe-pricing">
+<svg class="decoupes" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<clipPath id="fenetre-logo" clipPathUnits="objectBoundingBox"><path d="M0.0329,0.7389 L0.0329,0.0828 A0.0526,0.0510 0 0 1 0.0855,0.0318 L0.6184,0.0318 A0.0526,0.0510 0 0 1 0.6711,0.0828 L0.6711,0.5510 A0.0526,0.0510 0 0 1 0.6184,0.6019 L0.1941,0.6019 Z"/><path d="M0.9671,0.9682 L0.9671,0.3121 A0.0526,0.0510 0 0 0 0.9145,0.2611 L0.3816,0.2611 A0.0526,0.0510 0 0 0 0.3289,0.3121 L0.3289,0.7803 A0.0526,0.0510 0 0 0 0.3816,0.8312 L0.8059,0.8312 Z"/></clipPath>
+<clipPath id="fenetre-a" clipPathUnits="objectBoundingBox"><path d="M0.0000,1.0000 L0.0000,0.0721 A0.0825,0.0721 0 0 1 0.0825,0.0000 L0.9175,0.0000 A0.0825,0.0721 0 0 1 1.0000,0.0721 L1.0000,0.7342 A0.0825,0.0721 0 0 1 0.9175,0.8063 L0.2526,0.8063 Z"/></clipPath>
+<clipPath id="fenetre-b" clipPathUnits="objectBoundingBox"><path d="M1.0000,1.0000 L1.0000,0.0721 A0.0825,0.0721 0 0 0 0.9175,0.0000 L0.0825,0.0000 A0.0825,0.0721 0 0 0 0.0000,0.0721 L0.0000,0.7342 A0.0825,0.0721 0 0 0 0.0825,0.8063 L0.7474,0.8063 Z"/></clipPath>
+</defs></svg>
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><svg class="marque voile-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres voile-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i></span><span data-voile-libelle>Pricing team</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-objet" data-ouverture-objet><svg class="marque ouverture-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres ouverture-barres" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+  <img class="ouverture-mot" src="/assets/images/logo-clair.svg" alt="" width="214" height="38">
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="ValueMate" data-libelle="Home">
+      <img src="/assets/images/logo.svg" alt="" width="180" height="32">
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/commerciaux" data-libelle="Sales teams">Sales teams</a></li><li><a href="/en/equipe-pricing" data-libelle="Pricing team" aria-current="page">Pricing team</a></li><li><a href="/en/qui-nous-sommes" data-libelle="Who we are">Who we are</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="entete-langue" href="/equipe-pricing" hreflang="fr" lang="fr" data-langue="fr" aria-label="Version française">fr</a>
+      <a class="bouton" href="/en/demo" data-libelle="Demo and contact">Book a demo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <svg class="marque menu-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/commerciaux" class="menu-lien" data-libelle="Sales teams">Sales teams</a></li><li style="--i:2"><a href="/en/equipe-pricing" class="menu-lien" data-libelle="Pricing team" aria-current="page">Pricing team</a></li><li style="--i:3"><a href="/en/qui-nous-sommes" class="menu-lien" data-libelle="Who we are">Who we are</a></li><li style="--i:4"><a href="/en/demo" class="menu-lien" data-libelle="Demo and contact">Demo and contact</a></li></ul>
+  <p><a href="/en/demo" class="bouton" data-libelle="Demo and contact">Book a demo</a></p>
+  <p class="menu-mail"><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+  <p><a class="entete-langue" href="/equipe-pricing" hreflang="fr" lang="fr" data-langue="fr">Version française</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="partage" id="debut">
+  <div class="partage-texte">
+    <h1 data-anime="lignes">Your dashboards, in three sentences.</h1>
+    <p class="chapo masque-ecran-bas" data-anime style="--delai:.12s">ValueMate reads your data, extracts what matters and tells you in plain words.</p>
+    <div class="couv-actions" data-anime style="--delai:.2s"><a class="bouton" href="https://calendly.com/didier-vrignaud-valuemate/valuemate-echanges" target="_blank" rel="noopener" data-action-principale><span>Book a demo</span><svg class="icone-fleche" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a><p data-info-cle>1 day per month saved in analysis time</p></div>
+    <div class="phrases" data-phrases data-effet="trois-phrases">
+      <p class="phrases-titre">Your 3 key insights this quarter</p>
+      <ol><li data-phrase="1" tabindex="0"><span>Sales are up 5%, due to the customer acquisition campaign on the SMB segment.</span></li><li data-phrase="2" tabindex="0"><span>Overall profit is up 9%, due to the price increase on Asia-Pacific customers.</span></li><li data-phrase="3" tabindex="0"><span>North America is the region with the slowest growth.</span></li></ol>
+    </div>
+  </div>
+  <div class="mur fond-nuit" data-mur data-iris-centre role="img" aria-label="A wall of drawn dashboards" data-visuel>
+    <div class="mur-tuiles" aria-hidden="true"><div class="tuile t-l" data-tuile="1" style="--k:0"><span></span><svg viewBox="0 0 262 100" preserveAspectRatio="none"><rect class="mb" style="--i:0" x="0" y="70" width="26" height="30" rx="3"/><rect class="mb" style="--i:1" x="34" y="58" width="26" height="42" rx="3"/><rect class="mb" style="--i:2" x="68" y="64" width="26" height="36" rx="3"/><rect class="mb" style="--i:3" x="102" y="46" width="26" height="54" rx="3"/><rect class="mb" style="--i:4" x="136" y="38" width="26" height="62" rx="3"/><rect class="mb" style="--i:5" x="170" y="42" width="26" height="58" rx="3"/><rect class="mb" style="--i:6" x="204" y="20" width="26" height="80" rx="3"/><rect class="mb" style="--i:7" x="238" y="4" width="26" height="96" rx="3"/></svg></div><div class="tuile t-c" style="--k:1"><span></span><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="#3d6a82" stroke-width="18"/><circle class="mc" cx="50" cy="50" r="38" fill="none" stroke="#8ecae6" stroke-width="18" pathLength="1" stroke-dasharray=".62 1" transform="rotate(-90 50 50)"/></svg></div><div class="tuile t-c" style="--k:2"><span></span><svg viewBox="0 0 200 100" preserveAspectRatio="none"><path class="ml" d="M2 80 30 60 58 70 86 40 114 52 142 30 170 38 198 12" pathLength="1" fill="none" stroke="#8ecae6" stroke-width="5"/></svg></div><div class="tuile t-c" style="--k:3"><span></span><svg viewBox="0 0 200 100" preserveAspectRatio="none"><path d="M0 14h196M0 36h150M0 58h174M0 80h96" stroke="#8ecae6" stroke-width="9"/></svg></div><div class="tuile t-c" style="--k:4"><span></span><svg viewBox="0 0 120 100"><path d="M14 84a46 46 0 1 1 92 0" fill="none" stroke="#3d6a82" stroke-width="15" stroke-linecap="round"/><path class="mc" d="M14 84a46 46 0 0 1 66-41" fill="none" stroke="#ffb703" stroke-width="15" stroke-linecap="round"/></svg></div><div class="tuile t-l" data-tuile="2" style="--k:5"><span></span><svg viewBox="0 0 262 100" preserveAspectRatio="none"><path d="M0 100V78L44 66 88 70 131 48 175 40 218 22 262 8V100z" fill="#23597a"/><path class="ml" d="M0 78 44 66 88 70 131 48 175 40 218 22 262 8" pathLength="1" fill="none" stroke="#ffb703" stroke-width="5"/></svg></div><div class="tuile t-c" style="--k:6"><span></span><svg viewBox="0 0 194 100" preserveAspectRatio="none"><rect class="mb" style="--i:0" x="0" y="40" width="24" height="60" rx="3"/><rect class="mb" style="--i:1" x="32" y="56" width="24" height="44" rx="3"/><rect class="mb" style="--i:2" x="64" y="28" width="24" height="72" rx="3"/><rect class="mb" style="--i:3" x="96" y="62" width="24" height="38" rx="3"/><rect class="mb" style="--i:4" x="128" y="34" width="24" height="66" rx="3"/><rect class="mb" style="--i:5" x="160" y="48" width="24" height="52" rx="3"/></svg></div><div class="tuile t-c" style="--k:7"><span></span><svg viewBox="0 0 200 100"><g fill="#8ecae6"><circle cx="20" cy="70" r="7"/><circle cx="52" cy="48" r="12"/><circle cx="88" cy="62" r="6"/><circle cx="112" cy="30" r="15"/><circle cx="150" cy="52" r="9"/><circle cx="180" cy="22" r="11"/></g></svg></div><div class="tuile t-l" data-tuile="3" style="--k:8"><span></span><svg viewBox="0 0 262 100" preserveAspectRatio="none"><path d="M0 8h214v15H0zM0 31h176v15H0zM0 54h236v15H0z" fill="#8ecae6"/><path class="mr" d="M0 77h74v15H0z" fill="#fb8500"/></svg></div></div>
+  </div>
+</section>
+<section class="mois conteneur section" id="chaque-mois">
+  <div class="mois-texte"><h2 data-anime="lignes">And next month, it starts all over again.</h2><p class="chapo" data-anime>A lot of data, too many dashboards and not enough time to analyse them. Every month. ValueMate gives you one day back each time.</p></div>
+  <div class="douze" data-jouer data-effet="douze-mois" data-visuel aria-hidden="true"><span style="--i:0"><i class="rendu"></i><i class="passe" style="--hh:0.86"></i><b>J</b></span><span style="--i:1"><i class="rendu"></i><i class="passe" style="--hh:0.98"></i><b>F</b></span><span style="--i:2"><i class="rendu"></i><i class="passe" style="--hh:0.8"></i><b>M</b></span><span style="--i:3"><i class="rendu"></i><i class="passe" style="--hh:0.92"></i><b>A</b></span><span style="--i:4"><i class="rendu"><em>1 day back</em></i><i class="passe" style="--hh:1.04"></i><b>M</b></span><span style="--i:5"><i class="rendu"></i><i class="passe" style="--hh:0.84"></i><b>J</b></span><span style="--i:6"><i class="rendu"></i><i class="passe" style="--hh:0.95"></i><b>J</b></span><span style="--i:7"><i class="rendu"></i><i class="passe" style="--hh:0.78"></i><b>A</b></span><span style="--i:8"><i class="rendu"></i><i class="passe" style="--hh:1"></i><b>S</b></span><span style="--i:9"><i class="rendu"></i><i class="passe" style="--hh:0.9"></i><b>O</b></span><span style="--i:10"><i class="rendu"></i><i class="passe" style="--hh:0.97"></i><b>N</b></span><span style="--i:11"><i class="rendu"></i><i class="passe" style="--hh:0.85"></i><b>D</b></span></div>
+</section>
+<section class="fond-ciel modele section" id="votre-modele">
+  <div class="conteneur modele-grille">
+    <div>
+      <h2 data-anime="lignes">The synthesis, in your template.</h2>
+      <p class="chapo" data-anime>ValueMate writes its recommendations in your PowerPoint. Try it: pick your company colour.</p>
+      <div class="teintes" role="group" aria-label="Your template colour" data-teintes><button type="button" class="teinte" data-teinte="#1d4ed8" aria-pressed="true" style="--t:#1d4ed8"><i aria-hidden="true"></i><span>Blue</span></button><button type="button" class="teinte" data-teinte="#0f766e" aria-pressed="false" style="--t:#0f766e"><i aria-hidden="true"></i><span>Green</span></button><button type="button" class="teinte" data-teinte="#b91c1c" aria-pressed="false" style="--t:#b91c1c"><i aria-hidden="true"></i><span>Red</span></button><button type="button" class="teinte" data-teinte="#6d28d9" aria-pressed="false" style="--t:#6d28d9"><i aria-hidden="true"></i><span>Purple</span></button><button type="button" class="teinte" data-teinte="#18181b" aria-pressed="false" style="--t:#18181b"><i aria-hidden="true"></i><span>Black</span></button></div>
+    </div>
+    <div class="diapo-cadre">
+      <div class="diapo diapo--fond" aria-hidden="true"></div><div class="diapo diapo--fond2" aria-hidden="true"></div>
+      <div class="diapo" data-diapo data-effet="modele-a-vos-couleurs" data-visuel style="--t:#1d4ed8">
+        <span class="diapo-voile" aria-hidden="true"></span>
+        <p class="diapo-tete"><b>Quarterly synthesis</b><span>Your logo</span></p>
+        <div class="diapo-corps"><ul><li>Sales +5%, driven by SMBs</li><li>Profit +9%, price effect in Asia-Pacific</li><li>To watch: North America</li></ul><div class="diapo-graphe" aria-hidden="true"><i style="--h:40%;--i:0"></i><i style="--h:52%;--i:1"></i><i style="--h:48%;--i:2"></i><i style="--h:66%;--i:3"></i><i style="--h:78%;--i:4"></i><i style="--h:92%;--i:5"></i></div></div>
+        <p class="diapo-pied">Example · 1 / 12</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="creuse conteneur section" id="pourquoi">
+  <div class="creuse-texte">
+    <h2 data-anime="lignes">You ask why. ValueMate digs.</h2>
+    <p class="chapo" data-anime>One question leads to another: the analysis opens up, level by level.</p>
+    <p class="creuse-reponse" data-creuse-reponse role="status">Profit is up 9% this quarter.</p>
+    <button type="button" class="bouton" data-creuser><span>Why is profit going up?</span></button>
+  </div>
+  <div class="creuse-graphe" data-creuse data-effet="question-qui-creuse" data-visuel aria-hidden="true"><div class="cg-barres" data-creuse-barres><span style="--h:66%;--i:0"><i></i><b>Last quarter</b></span><span style="--h:88%;--i:1" class="vif"><i></i><b>This quarter</b></span></div><p class="cg-note">Illustrative example</p></div>
+  <script type="application/json" data-creuse-textes>[{"reponse":"Profit is up 9% this quarter.","question":"Why is profit going up?","noms":["Last quarter","This quarter"],"hauteurs":[66,88],"vif":1},{"reponse":"Almost all of it comes from Asia-Pacific.","question":"What is changing in Asia-Pacific?","noms":["Europe","North America","Asia-Pacific","Others"],"hauteurs":[34,12,90,22],"vif":2},{"reponse":"The price increase went through, and volumes held.","question":"Start over","noms":["Volume effect","Price effect"],"hauteurs":[26,92],"vif":1}]</script>
+</section>
+<section class="fond-nuit trois section" id="gains">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Less analysis, more action.</h2>
+    <ul class="trois-liste" data-anime="cascade"><li><svg class="tg" data-visuel data-boucle-css viewBox="0 0 92 72" aria-hidden="true"><rect x="0" y="24" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="22" y="24" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="66" y="24" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="0" y="46" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="22" y="46" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="44" y="46" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="66" y="46" width="17" height="17" rx="4" fill="#8ecae6"/><rect x="45.5" y="25.5" width="14" height="14" rx="4" fill="none" stroke="#fb8500" stroke-width="3"/><rect class="tg-j" x="44" y="24" width="17" height="17" rx="4" fill="#fb8500"/></svg><strong>1 day</strong><span>per month saved in analysis time</span></li><li><svg class="tg" data-visuel data-boucle-css viewBox="0 0 92 72" aria-hidden="true"><rect class="tg-b" style="--i:0" x="0" y="48" width="17" height="22" rx="4" fill="#8ecae6"/><rect class="tg-b" style="--i:1" x="23" y="36" width="17" height="34" rx="4" fill="#8ecae6"/><rect class="tg-b" style="--i:2" x="46" y="26" width="17" height="44" rx="4" fill="#8ecae6"/><rect class="tg-b" style="--i:3" x="69" y="4" width="17" height="66" rx="4" fill="#fb8500"/></svg><strong>+20 to 30 bps</strong><span>of margin in 12 months, through quick wins</span></li><li><svg class="tg" data-visuel data-boucle-css viewBox="0 0 92 72" aria-hidden="true"><circle cx="46" cy="36" r="31" fill="none" stroke="#8ecae6" stroke-width="7"/><path class="tg-a" d="M46 36V15" stroke="#fb8500" stroke-width="6" stroke-linecap="round"/><path d="M46 36h14" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg><strong>Time</strong><span>to implement what you have decided</span></li></ul>
+    <p class="trois-fin"><span class="barres trois-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i></span><span>Thirty minutes to watch the synthesis happen before your eyes.</span><a href="/en/demo" class="bouton" data-libelle="Demo and contact">Book a demo</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied fond-nuit" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.svg" alt="ValueMate" width="214" height="38">
+      <p class="pied-phrase">Just ask for the right price.</p>
+      <span class="barres pied-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></span>
+    </div>
+    <nav aria-label="The site">
+      <ul><li><a href="/en" data-libelle="Home">Home</a></li><li><a href="/en/commerciaux" data-libelle="Sales teams">Sales teams</a></li><li><a href="/en/equipe-pricing" data-libelle="Pricing team" aria-current="page">Pricing team</a></li><li><a href="/en/qui-nous-sommes" data-libelle="Who we are">Who we are</a></li><li><a href="/en/demo" data-libelle="Demo and contact">Demo and contact</a></li></ul>
+    </nav>
+    <div class="pied-club">
+      <p><b>Born at The Pricing Club</b><br>More than 7,000 pricing professionals across Europe.</p>
+      <p><a href="mailto:didier.vrignaud@valuemate.tech">didier.vrignaud@valuemate.tech</a></p>
+      <p><a class="pied-haut" href="#haut" data-sans-transition>Back to top</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>© ValueMate</p><p>Legal notice: to be completed</p><p>Privacy policy: to be completed</p><p>Mock-up. The quotes and conversations shown are examples.</p></div>
+</footer>
+<div data-barre-fixe>
+  <a href="/en/demo?sujet=pricing#ecrire" class="bouton bouton--contour" data-libelle="Demo and contact">Write to us</a>
+  <a class="bouton" href="/en/demo" data-libelle="Demo and contact">Book a demo</a>
+</div>
+</body>
+</html>

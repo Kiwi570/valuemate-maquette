@@ -1,0 +1,478 @@
+{
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture-net.jpg",
+    "role": "carte-service",
+    "alt": "Un commercial vu de dos, assis à une table claire, un dossier orange devant lui",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "bf8b9ab0de8be1b2",
+    "ratio": "304:314",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 32.3,
+      "y": 28,
+      "l": 67.7,
+      "h": 72
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.84,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.32,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1108,
+      "height": 1144,
+      "source": [
+        1108,
+        1145
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,05 fois (source de 1108 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-480.webp",
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1168.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-480.webp": 8184,
+      "grok/accueil-ouverture-640.webp": 12888,
+      "grok/accueil-ouverture-1168.webp": 36456
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Un commercial vu de dos, assis à une table claire, un dossier orange devant lui\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '304 / 314' })"
+  },
+  "grok/commerciaux-ouverture": {
+    "nom": "grok/commerciaux-ouverture",
+    "source": "recu/grok/commerciaux-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une commerciale vue de dos traverse un hall vitré, un porte-documents orange sous le bras",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "501f9a696dd8796a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "68% 62%"
+    },
+    "cadrage": "59% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 27.8,
+      "l": 81.3,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/commerciaux-ouverture-640.webp",
+      "grok/commerciaux-ouverture-1280.webp",
+      "grok/commerciaux-ouverture-1920.webp",
+      "grok/commerciaux-ouverture-mobile-640.webp",
+      "grok/commerciaux-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/commerciaux-ouverture-640.webp": 11792,
+      "grok/commerciaux-ouverture-1280.webp": 27182,
+      "grok/commerciaux-ouverture-1920.webp": 44496,
+      "grok/commerciaux-ouverture-mobile-640.webp": 22152,
+      "grok/commerciaux-ouverture-mobile-1080.webp": 44050
+    },
+    "media": "c.media({ nom: 'grok/commerciaux-ouverture', alt: \"Une commerciale vue de dos traverse un hall vitré, un porte-documents orange sous le bras\", cadrage: '59% 52%', cadrageMobile: '68% 62%', sizes: '100vw', priorite: true })"
+  },
+  "grok/commerciaux-voix": {
+    "nom": "grok/commerciaux-voix",
+    "source": "recu/grok/commerciaux-voix.jpg",
+    "role": "carte-service",
+    "alt": "Un homme vu de trois quarts arrière, près d’une fenêtre, parle à son téléphone tenu devant lui",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "46ca619d31d69cee",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "66% 57%",
+    "sujet": {
+      "x": 37.5,
+      "y": 4.5,
+      "l": 59.4,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/commerciaux-voix-480.webp",
+      "grok/commerciaux-voix-640.webp",
+      "grok/commerciaux-voix-1168.webp"
+    ],
+    "poids": {
+      "grok/commerciaux-voix-480.webp": 8280,
+      "grok/commerciaux-voix-640.webp": 11818,
+      "grok/commerciaux-voix-1168.webp": 25716
+    },
+    "media": "c.media({ nom: 'grok/commerciaux-voix', alt: \"Un homme vu de trois quarts arrière, près d’une fenêtre, parle à son téléphone tenu devant lui\", cadrage: '66% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/accueil-atelier": {
+    "nom": "grok/accueil-atelier",
+    "source": "recu/grok/accueil-atelier.jpg",
+    "role": "carte-service",
+    "alt": "Une table d’atelier vue de dessus, couverte de fiches vierges bleues, blanches et orange",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b9865f127776ea0e",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "27% 70%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 87.5,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-atelier-480.webp",
+      "grok/accueil-atelier-640.webp",
+      "grok/accueil-atelier-1168.webp"
+    ],
+    "poids": {
+      "grok/accueil-atelier-480.webp": 12532,
+      "grok/accueil-atelier-640.webp": 19196,
+      "grok/accueil-atelier-1168.webp": 47470
+    },
+    "media": "c.media({ nom: 'grok/accueil-atelier', alt: \"Une table d’atelier vue de dessus, couverte de fiches vierges bleues, blanches et orange\", cadrage: '27% 70%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/accueil-appel": {
+    "nom": "grok/accueil-appel",
+    "source": "recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Deux chaises vides de part et d’autre d’une petite table, près d’une grande fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "6300f07015bffa6a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": null,
+    "cadrage": "60% 71%",
+    "sujet": {
+      "x": 31.3,
+      "y": 50,
+      "l": 65.6,
+      "h": 38.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-appel-640.webp",
+      "grok/accueil-appel-1280.webp",
+      "grok/accueil-appel-1920.webp"
+    ],
+    "poids": {
+      "grok/accueil-appel-640.webp": 9342,
+      "grok/accueil-appel-1280.webp": 24946,
+      "grok/accueil-appel-1920.webp": 43968
+    },
+    "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Deux chaises vides de part et d’autre d’une petite table, près d’une grande fenêtre\", cadrage: '60% 71%', sizes: '100vw' })"
+  },
+  "grok/demo-ouverture": {
+    "nom": "grok/demo-ouverture",
+    "source": "recu/grok/demo-ouverture.jpg",
+    "role": "carte-service",
+    "alt": "Un bureau clair au matin, une tasse orange posée près d’un ordinateur fermé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "1bfc1bde7bb802b6",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "44% 71%",
+    "sujet": {
+      "x": 0,
+      "y": 40,
+      "l": 95.5,
+      "h": 60
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/demo-ouverture-480.webp",
+      "grok/demo-ouverture-640.webp",
+      "grok/demo-ouverture-1168.webp"
+    ],
+    "poids": {
+      "grok/demo-ouverture-480.webp": 12146,
+      "grok/demo-ouverture-640.webp": 18404,
+      "grok/demo-ouverture-1168.webp": 44014
+    },
+    "media": "c.media({ nom: 'grok/demo-ouverture', alt: \"Un bureau clair au matin, une tasse orange posée près d’un ordinateur fermé\", cadrage: '44% 71%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "logo-valuemate": {
+    "nom": "logo-valuemate",
+    "source": "recu/site/logo.png",
+    "role": "logo",
+    "alt": "ValueMate",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "2eac4460c861d65c",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-valuemate-240.webp",
+      "logo-valuemate-480.webp"
+    ],
+    "poids": {
+      "logo-valuemate-240.webp": 5098,
+      "logo-valuemate-480.webp": 10896
+    },
+    "media": "c.media({ nom: 'logo-valuemate', alt: \"ValueMate\", sizes: '240px' })"
+  }
+}

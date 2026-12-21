@@ -1,0 +1,59 @@
+[
+ {
+  "nom": "ordinateur",
+  "nombre": 1,
+  "part": 91,
+  "longueur": 0.9,
+  "epingle": null,
+  "change": null,
+  "seul": 1,
+  "main": 6,
+  "arret": 19,
+  "gestes": {
+   "balayage": true,
+   "boutons": 2,
+   "cibles": [
+    "Est-ce que j’applique bien not",
+    "Tenez pour parler"
+   ]
+  }
+ },
+ {
+  "nom": "telephone",
+  "nombre": 1,
+  "part": 91,
+  "longueur": 0.9,
+  "epingle": null,
+  "change": null,
+  "seul": 3,
+  "main": 73,
+  "arret": 20,
+  "gestes": {
+   "balayage": true,
+   "boutons": 2,
+   "cibles": [
+    "Est-ce que j’applique bien not",
+    "Tenez pour parler"
+   ]
+  }
+ },
+ {
+  "nom": "petit-telephone",
+  "nombre": 1,
+  "part": 87,
+  "longueur": 0.9,
+  "epingle": null,
+  "change": null,
+  "seul": 4,
+  "main": 75,
+  "arret": 33,
+  "gestes": {
+   "balayage": true,
+   "boutons": 2,
+   "cibles": [
+    "Est-ce que j’applique bien not",
+    "Tenez pour parler"
+   ]
+  }
+ }
+]

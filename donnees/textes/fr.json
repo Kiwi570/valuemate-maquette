@@ -1,0 +1,385 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "English version",
+    "actionEntete": "Planifier une démo",
+    "ecrire": "Écrire",
+    "sommaire": "Le site",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette. Les devis et les dialogues affichés sont des exemples.",
+    "legal": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "exemple": "Exemple",
+    "nouvelOnglet": "(nouvel onglet)",
+    "clubTitre": "Né au Club du Pricing",
+    "clubTexte": "Plus de 7 000 professionnels du pricing à travers l’Europe.",
+    "piedPhrase": "Le bon prix se demande à voix haute."
+  },
+  "pages": {
+    "404": {
+      "titre": "Page introuvable | ValueMate",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
+    "accueil": {
+      "titre": "ValueMate : l’agent IA qui aide vos commerciaux à fixer le bon prix",
+      "description": "ValueMate donne à vos équipes commerciales des recommandations de prix en temps réel, selon votre politique tarifaire. +20 à 30 bps de marge en 12 mois.",
+      "nav": "Accueil",
+      "partageAlt": "ValueMate, le bon prix au moment du devis",
+      "accroche": "Le bon prix, au moment du devis."
+    },
+    "commerciaux": {
+      "titre": "Pour vos commerciaux : le bon prix pendant la cotation | ValueMate",
+      "description": "Un agent IA à qui vos commerciaux parlent pendant la cotation : politique de prix, marge, lignes oubliées. +30 % de conformité tarifaire en 3 mois.",
+      "nav": "Commerciaux",
+      "partageAlt": "ValueMate pour les équipes commerciales",
+      "accroche": "Votre client attend un prix. Elle l’a."
+    },
+    "equipe-pricing": {
+      "titre": "Pour votre équipe pricing : vos tableaux de bord en trois phrases | ValueMate",
+      "description": "ValueMate résume vos tableaux de bord, écrit la synthèse sur votre modèle PowerPoint et répond à vos questions. 1 jour gagné par mois.",
+      "nav": "Équipe pricing",
+      "partageAlt": "ValueMate pour les équipes pricing",
+      "accroche": "Vos tableaux de bord, en trois phrases."
+    },
+    "qui-nous-sommes": {
+      "titre": "Qui nous sommes : des experts du pricing et de l’IA | ValueMate",
+      "description": "ValueMate est né au Club du Pricing, qui rassemble plus de 7 000 professionnels en Europe, avec des experts en intelligence artificielle.",
+      "nav": "Qui nous sommes",
+      "partageAlt": "L’équipe ValueMate et le Club du Pricing",
+      "accroche": "Le pricing échoue rarement sur le papier."
+    },
+    "demo": {
+      "titre": "Démo et contact : 30 minutes pour voir ValueMate",
+      "description": "Prenez un rendez-vous de 30 minutes, regardez une vraie conversation avec Pricie ou écrivez-nous.",
+      "nav": "Démo et contact",
+      "partageAlt": "Réserver une démo de ValueMate",
+      "accroche": "Trente minutes, et vous savez."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "titre": "Le bon prix, au moment du devis.",
+      "texte": "ValueMate est l’agent IA que vos équipes de vente attendaient. Vos commerciaux lui parlent, il recommande le prix qui suit votre politique tarifaire.",
+      "essayer": "Essayer le micro",
+      "info": "30 minutes, un de ces prochains jours",
+      "question": "Il me demande 12 %…",
+      "ecoute": "Pricie écoute",
+      "conseillee": "Restez à",
+      "alt": "Un commercial vu de dos, assis à une table claire, un dossier orange devant lui"
+    }
+  },
+  "moment": {
+    "titre": "Tenez le micro.",
+    "intro": "Réglez la remise, choisissez une question et gardez le doigt appuyé. Pricie vous répond, et le devis se corrige.",
+    "devis": "Devis d’exemple",
+    "devisNote": "Conseil et déploiement",
+    "prix": "Prix proposé",
+    "marge": "Marge",
+    "remise": "Remise accordée",
+    "cout": "Elle vous coûte",
+    "limite": "Votre politique : {n} %",
+    "frais": "Frais annexes",
+    "pricie": "Pricie",
+    "role": "L’agent de ValueMate",
+    "voixOff": "Écouter sa voix",
+    "voixOn": "Couper sa voix",
+    "bonjour": "Bonjour, je suis Pricie. J’ai repéré plusieurs façons d’améliorer ce devis. Je vous aide ?",
+    "choix": "Choisissez une question",
+    "q1": "Est-ce que j’applique bien notre politique de prix ?",
+    "q2": "Puis-je améliorer ma marge sans risquer la vente ?",
+    "q3": "Est-ce que j’ai tout prévu dans ce devis ?",
+    "r1non": "Pas tout à fait. À {d} %, vous dépassez votre politique, qui s’arrête à {l} % pour ce devis. Je vous y ramène : vous gardez {g}.",
+    "r1oui": "Oui. À {d} %, vous restez dans votre politique, qui s’arrête à {l} % pour ce devis. Tenez bon.",
+    "r2": "Oui. Baissez la ligne 1 de 5 % : elle est très sensible au prix. Montez trois autres lignes de 20 % : elles le sont peu. Vos chances restent les mêmes, votre marge monte.",
+    "r3": "Il manque une ligne : les frais annexes. Elle est courante sur ce type de devis. L’ajouter protège votre marge.",
+    "micro": "Tenez pour parler",
+    "ecoute": "Pricie vous écoute…",
+    "relachez": "Relâchez, elle répond",
+    "pense": "Elle regarde le devis…",
+    "parle": "Pricie répond",
+    "encore": "Question suivante : tenez le micro",
+    "finTitre": "{g} de mieux sur ce devis",
+    "finTexte": "Trois questions, et il est prêt à partir.",
+    "recommencer": "Recommencer",
+    "reprendre": "Tenez pour recommencer",
+    "tampon": "Prêt à envoyer",
+    "note": "Démonstration : votre micro reste éteint, rien n’est enregistré."
+  },
+  "constat": {
+    "chiffre": "83 %",
+    "titre": "de vos devis laissent de l’argent sur la table.",
+    "texte": "Parce que vos commerciaux manquent de recommandations prix en temps réel.",
+    "alt": "Cent devis : 83 laissent tomber une pièce, empilée sur la table"
+  },
+  "gains": {
+    "titre": "Ce que vos équipes y gagnent.",
+    "g1": "+20 à 30 %",
+    "g1t": "de discipline tarifaire",
+    "g1d": "Vos règles de prix sortent du classeur et arrivent dans les devis.",
+    "g2": "+20 à 30 bps",
+    "g2t": "de marge en 12 mois",
+    "g2d": "Un bps, c’est un centième de point. Trente, sur tout un chiffre d’affaires, cela se voit.",
+    "g3": "1 à 2 jours",
+    "g3t": "gagnés par mois",
+    "g3d": "Moins d’heures à fouiller les tableaux de bord, plus de temps pour agir.",
+    "politique": "votre politique",
+    "mois": "12 mois"
+  },
+  "equipes": {
+    "titre": "Deux équipes, le même agent.",
+    "v": "Vos commerciaux",
+    "vt": "Ils préparent un devis. Ils posent leur question, la recommandation arrive tout de suite.",
+    "vq": "Je peux descendre jusqu’où ?",
+    "vr": "Jusqu’à 6 %. Pas plus.",
+    "vl": "Pendant la cotation",
+    "p": "Votre équipe pricing",
+    "pt": "Elle a trop de tableaux de bord, et il faut recommencer tous les mois. ValueMate en fait la synthèse.",
+    "pl": "Chaque mois",
+    "p1": "Ventes : +5 %",
+    "p2": "Profit : +9 %",
+    "p3": "Une région ralentit"
+  },
+  "outils": {
+    "titre": "ValueMate se branche sur ce que vous avez.",
+    "texte": "Vos outils restent en place. ValueMate en est l’extension.",
+    "fCrm": "Votre CRM",
+    "fBi": "Votre BI",
+    "fPrix": "Votre logiciel de pricing",
+    "fExcel": "Vos fichiers Excel",
+    "fRien": "Rien de tout cela ?",
+    "nCrm": "Salesforce, HubSpot, monday.com, Copper, Airtable, Notion",
+    "nBi": "Power BI, Tableau, Looker, QlikView, Domo",
+    "nPrix": "Vendavo, Pricefx, PROS, Zilliant, Syncron, Open Pricer, Vistex et d’autres",
+    "nExcel": "Vos transactions ou vos devis passés suffisent pour commencer.",
+    "nRien": "Nous écrivons avec vous sa description de poste, et ValueMate travaille sans données."
+  },
+  "demarche": {
+    "titre": "Avant de commencer, elle a sa fiche de poste.",
+    "e1": "Un atelier avec vous",
+    "e1t": "Nos experts pricing adaptent ValueMate à vos besoins.",
+    "e2": "Vos règles, vos modèles",
+    "e2t": "Politique de prix, sources de données, modèles de documents.",
+    "e3": "Un essai",
+    "e3t": "Nous testons et apprenons, avec vous ou vos utilisateurs de test.",
+    "e4": "Toute l’équipe",
+    "e4t": "La mise en œuvre à grande échelle, une fois que tout est juste.",
+    "fiche": "Fiche de poste",
+    "f0": "Pricie, agent ValueMate",
+    "f1": "Mission",
+    "f1v": "Aider chaque commercial à fixer le bon prix",
+    "f2": "Règles",
+    "f2v": "Votre politique tarifaire, vos modèles",
+    "f3": "Période d’essai",
+    "f3v": "Avec vos utilisateurs de test",
+    "f4": "Prise de poste",
+    "f4v": "Toutes vos équipes de vente",
+    "tampon": "Bienvenue",
+    "alt": "Une table d’atelier couverte de fiches vierges bleues, blanches et orange",
+    "club": "Besoin de plus d’aide sur vos prix ? Nos partenaires du Club du Pricing peuvent se joindre à nous."
+  },
+  "faq": {
+    "titre": "Vos questions, crêpes comprises.",
+    "q1": "ValueMate remplace-t-il mon logiciel de tarification ?",
+    "r1": "Non. Votre logiciel reste essentiel pour produire les recommandations que vous avez définies. ValueMate aide vos équipes commerciales à les comprendre et à les appliquer plus souvent. Sans logiciel, il relaie la politique tarifaire que vous avez fixée, ou apporte à vos commerciaux leurs premiers repères de prix.",
+    "q2": "Peut-il fonctionner sans source de données fiable ?",
+    "r2": "Oui. Des fichiers Excel de transactions ou de devis passés lui suffisent pour comprendre comment vos clients acceptent vos prix. Et si vous n’en avez pas, nos experts écrivent avec vous sa description de poste, pour que ses recommandations soient utiles même sans données.",
+    "q3": "Nous accompagnez-vous sur le pricing ?",
+    "r3": "Oui. Nous sommes des experts en tarification, avec une expérience opérationnelle et de conseil. Nous commençons toujours par un atelier. S’il vous faut davantage, nous vous aidons directement ou avec nos partenaires du Club du Pricing.",
+    "q4": "Sera-t-il adapté à nos besoins ?",
+    "r4": "Oui. Après l’atelier, ValueMate est personnalisé, puis testé avec vous ou vos utilisateurs de test, avant d’être mis en œuvre à grande échelle.",
+    "q5": "ValueMate peut-il nous faire des crêpes ?",
+    "r5": "Très bonne remarque, merci de la poser ! Pas pour le moment. Mais qui sait ce que l’IA saura faire demain…"
+  },
+  "appel": {
+    "titre": "Le plus simple, c’est de vous le montrer.",
+    "texte": "Trente minutes, un de ces prochains jours.",
+    "alt": "Deux fauteuils vides, un bleu et un orange, face à face autour d’une petite table"
+  },
+  "com": {
+    "titre": "Votre client attend un prix. Vos commerciaux l’ont.",
+    "texte": "Pendant la cotation, ils posent leur question à voix haute. ValueMate répond tout de suite, selon votre politique de prix.",
+    "info": "+30 % de conformité tarifaire en 3 mois",
+    "alt": "Une commerciale vue de dos traverse un hall vitré, un porte-documents orange sous le bras",
+    "bq": "Je peux aller jusqu’où ?",
+    "br": "6 %, pas plus.",
+    "pile": {
+      "titre": "Vous leur donnez des analyses. Ils ont besoin d’une phrase.",
+      "texte": "Vos équipes n’ont pas le temps de tirer des enseignements de vos rapports. La conformité tarifaire reste faible, et de l’argent reste sur la table.",
+      "phrase": "« Restez à 6 %, et ajoutez la formation. »",
+      "r1": "Marges par segment",
+      "r2": "Remises du mois",
+      "r3": "Sensibilité au prix",
+      "r4": "Devis gagnés",
+      "r5": "Politique tarifaire"
+    },
+    "dial": {
+      "titre": "Une vraie conversation, presque mot pour mot.",
+      "texte": "Ces échanges viennent de la vidéo de démonstration. Vous pouvez l’écouter en entier.",
+      "lien": "Voir la vidéo, 2 min 16",
+      "alt": "Un homme vu de trois quarts arrière, près d’une fenêtre, parle à son téléphone tenu devant lui",
+      "m1": "Comment améliorer ma marge sans mettre la vente en danger ?",
+      "p1": "Baissez la ligne 1 de 5 % : elle est très sensible au prix. En même temps, montez trois autres lignes d’environ 20 %. Vos chances de gagner ne changent pas, votre marge si.",
+      "m2": "Est-ce que j’oublie quelque chose dans ce devis ?",
+      "p2": "Oui, peut-être une ligne importante. Elle est courante dans ce genre de situation, et l’ajouter protège votre marge.",
+      "m3": "Et par rapport aux devis que nous avons gagnés ?",
+      "p3": "Côté marge, celui-ci est parmi les 20 % les plus bas. Avec ce client, nous gagnons neuf fois sur dix, souvent avec de meilleures marges. Vous pouvez faire mieux.",
+      "bas": "marge basse",
+      "haut": "marge haute",
+      "ici": "ce devis"
+    },
+    "axe": {
+      "titre": "Trois mois pour le voir, douze pour le compter.",
+      "a0": "Dès le départ",
+      "a0t": "Des commerciaux plus engagés",
+      "a3": "3 mois",
+      "a3t": "+30 % de conformité tarifaire",
+      "a12": "12 mois",
+      "a12t": "+20 à 30 bps de marge"
+    },
+    "fin": {
+      "titre": "Et votre équipe pricing ?",
+      "texte": "Elle retrouve un jour par mois.",
+      "lien": "Voir ce qu’elle y gagne"
+    }
+  },
+  "pri": {
+    "titre": "Vos tableaux de bord, en trois phrases.",
+    "texte": "ValueMate lit vos données, en tire l’essentiel et vous le dit simplement.",
+    "info": "1 jour par mois économisé en temps d’analyse",
+    "s0": "Ce trimestre, trois choses à retenir",
+    "s1": "Les ventes montent de 5 %, grâce à la campagne d’acquisition auprès des PME.",
+    "s2": "Le profit gagne 9 %, grâce à la hausse de prix en Asie-Pacifique.",
+    "s3": "L’Amérique du Nord est la région qui progresse le moins vite.",
+    "alt": "Un mur de tableaux de bord dessinés",
+    "mois": {
+      "titre": "Et le mois prochain, on recommence.",
+      "texte": "Beaucoup de données, trop de tableaux de bord, pas assez de temps pour les analyser. Tous les mois. ValueMate vous rend une journée à chaque fois.",
+      "avant": "analyse",
+      "rendu": "1 jour rendu",
+      "lettres": "J F M A M J J A S O N D"
+    },
+    "modele": {
+      "titre": "La synthèse, sur votre modèle.",
+      "texte": "ValueMate écrit ses recommandations dans votre PowerPoint. Essayez : choisissez la couleur de votre entreprise.",
+      "choix": "La couleur de votre modèle",
+      "c1": "Bleu",
+      "c2": "Vert",
+      "c3": "Rouge",
+      "c4": "Violet",
+      "c5": "Noir",
+      "logo": "Votre logo",
+      "dtitre": "Synthèse du trimestre",
+      "d1": "Ventes +5 %, portées par les PME",
+      "d2": "Profit +9 %, effet prix en Asie-Pacifique",
+      "d3": "À surveiller : Amérique du Nord",
+      "page": "1 / 12"
+    },
+    "creuse": {
+      "titre": "Vous demandez pourquoi. ValueMate creuse.",
+      "texte": "Une question en appelle une autre : l’analyse s’ouvre, niveau par niveau.",
+      "q1": "Pourquoi le profit monte-t-il ?",
+      "q2": "Qu’est-ce qui change en Asie-Pacifique ?",
+      "q3": "Reprendre au début",
+      "r0": "Le profit gagne 9 % ce trimestre.",
+      "r1": "Presque tout vient d’Asie-Pacifique.",
+      "r2": "La hausse de prix est passée, et les volumes ont tenu.",
+      "n0": "Trimestre précédent|Ce trimestre",
+      "n1": "Europe|Amérique du Nord|Asie-Pacifique|Autres",
+      "n2": "Effet volume|Effet prix",
+      "note": "Exemple illustratif"
+    },
+    "gain": {
+      "titre": "Moins d’analyse, plus d’action.",
+      "g1": "1 jour",
+      "g1t": "par mois économisé en temps d’analyse",
+      "g2": "+20 à 30 bps",
+      "g2t": "de marge en 12 mois, par des gains rapides",
+      "g3": "Du temps",
+      "g3t": "pour mettre en œuvre ce que vous avez décidé"
+    },
+    "fin": {
+      "texte": "Trente minutes pour voir la synthèse se faire sous vos yeux."
+    }
+  },
+  "qui": {
+    "titre": "Le pricing échoue rarement sur le papier.",
+    "texte": "Il échoue à la mise en œuvre. Au Club du Pricing, nous l’avons constaté sur la très grande majorité des projets. ValueMate est né de là.",
+    "info": "Plus de 7 000 professionnels du pricing en Europe",
+    "points": "7 000 points, un par membre du Club, réunis dans le logo ValueMate",
+    "action": "Rencontrer l’équipe",
+    "alliance": {
+      "titre": "Deux métiers se parlent.",
+      "a": "Le pricing",
+      "at": "Des méthodologies de tarification de pointe, une expérience opérationnelle et de conseil.",
+      "b": "L’intelligence artificielle",
+      "bt": "Des experts qui apportent les derniers avancements de l’IA.",
+      "ab": "ValueMate"
+    },
+    "equipe": {
+      "titre": "Ceux qui vous répondent.",
+      "malik": "Fondateur",
+      "didier": "Chief Solution Officer",
+      "ecrire": "Lui écrire",
+      "rdv": "Prendre rendez-vous",
+      "pricie": "L’agent de ValueMate",
+      "essayer": "Lui parler"
+    },
+    "club": {
+      "titre": "Le Club du Pricing",
+      "texte": "ValueMate est né ici, parmi plus de 7 000 professionnels du pricing à travers l’Europe. Leurs experts peuvent rejoindre votre projet quand vous en avez besoin.",
+      "lien": "Visiter le site du Club"
+    }
+  },
+  "demo": {
+    "titre": "Trente minutes, et vous savez.",
+    "texte": "Le meilleur moyen de vous convaincre, c’est de vous le montrer. Choisissez un créneau dans les prochains jours.",
+    "action": "Choisir un créneau",
+    "info": "Agenda en ligne de Didier Vrignaud",
+    "min": "min",
+    "alt": "Un bureau clair au matin, une tasse orange fumante près d’un ordinateur fermé",
+    "video": {
+      "titre": "Pas maintenant ? Écoutez Pricie.",
+      "texte": "Une vraie conversation sur un vrai devis, en anglais.",
+      "lire": "Lire la vidéo, 2 min 16, en anglais",
+      "chap": "Aller directement à",
+      "c1": "La rencontre",
+      "c2": "Améliorer la marge",
+      "c3": "La ligne oubliée",
+      "c4": "Les devis déjà gagnés"
+    },
+    "form": {
+      "titre": "Ou écrivez-nous.",
+      "texte": "Nous nous assurons de vous répondre rapidement.",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "email": "E-mail",
+      "entreprise": "Entreprise",
+      "fonction": "Fonction",
+      "sujet": "C’est pour",
+      "s1": "Mes équipes commerciales",
+      "s2": "Mon équipe pricing",
+      "s3": "Les deux",
+      "message": "Votre message",
+      "donnees": "Vos données servent uniquement à vous répondre. Politique de confidentialité : à compléter.",
+      "envoyer": "Envoyer",
+      "b0": "Bonjour Didier,",
+      "b1": "ici {p}",
+      "b2": "de {e}",
+      "b3": "Votre message s’écrit ici.",
+      "didier": "Didier Vrignaud vous répond"
+    }
+  },
+  "introuvable": {
+    "titre": "Cette page est partie faire des crêpes.",
+    "texte": "L’adresse n’existe pas, ou plus. Le bon prix, lui, est toujours là.",
+    "retour": "Revenir à l’accueil",
+    "sauter": "Faire sauter la crêpe"
+  }
+}

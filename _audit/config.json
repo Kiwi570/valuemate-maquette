@@ -1,0 +1,7 @@
+{
+  "pagesTypes": ["/", "/commerciaux", "/equipe-pricing", "/qui-nous-sommes", "/demo"],
+  "siteActuel": "www.valuemate.tech",
+  "lieuxReels": [],
+  "momentGestes": ["[data-q=\"1\"]", "[data-micro]"],
+  "effets": ["tenez-le-micro", "reponse-dans-le-logo", "cent-devis", "devis-dans-la-regle", "regle-bps", "deux-jours", "question-reponse", "graphiques-en-phrases", "sources-qui-se-branchent", "fiche-de-poste", "crepe-qui-saute", "voix-qui-porte", "bulles-en-marche", "rapports-en-une-phrase", "fil-de-conversation", "place-du-devis", "calendrier-des-gains", "trois-phrases", "douze-mois", "modele-a-vos-couleurs", "question-qui-creuse", "sept-mille-points", "deux-bulles", "trente-minutes", "ecran-qui-s-ouvre", "lettre-qui-s-ecrit"]
+}

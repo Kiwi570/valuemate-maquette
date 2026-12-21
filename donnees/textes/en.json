@@ -1,0 +1,385 @@
+{
+  "commun": {
+    "navigation": "Main navigation",
+    "menu": "Menu",
+    "fermer": "Close",
+    "langueAutre": "Version française",
+    "actionEntete": "Book a demo",
+    "ecrire": "Write to us",
+    "sommaire": "The site",
+    "retourHaut": "Back to top",
+    "maquette": "Mock-up. The quotes and conversations shown are examples.",
+    "legal": "Legal notice: to be completed",
+    "confidentialite": "Privacy policy: to be completed",
+    "evitement": "Skip to content",
+    "mentionIa": "Generated image",
+    "exemple": "Example",
+    "nouvelOnglet": "(new tab)",
+    "clubTitre": "Born at The Pricing Club",
+    "clubTexte": "More than 7,000 pricing professionals across Europe.",
+    "piedPhrase": "Just ask for the right price."
+  },
+  "pages": {
+    "404": {
+      "titre": "Page not found | ValueMate",
+      "description": "This page does not exist.",
+      "nav": "Page not found",
+      "partageAlt": "Page not found",
+      "accroche": "Page not found"
+    },
+    "accueil": {
+      "titre": "ValueMate: the AI agent that helps your sales teams price better",
+      "description": "ValueMate gives your sales teams real-time pricing recommendations based on your pricing policy. +20 to 30 bps of margin in 12 months.",
+      "nav": "Home",
+      "partageAlt": "ValueMate, the right price at quoting time",
+      "accroche": "The right price, right when you quote."
+    },
+    "commerciaux": {
+      "titre": "For your sales teams: the right price while quoting | ValueMate",
+      "description": "An AI agent your sales people talk to while quoting: pricing policy, margin, missing lines. +30% pricing compliance in 3 months.",
+      "nav": "Sales teams",
+      "partageAlt": "ValueMate for sales teams",
+      "accroche": "Your client wants a price. She has it."
+    },
+    "equipe-pricing": {
+      "titre": "For your pricing team: your dashboards in three sentences | ValueMate",
+      "description": "ValueMate sums up your dashboards, writes the synthesis in your PowerPoint template and answers your questions. 1 day saved per month.",
+      "nav": "Pricing team",
+      "partageAlt": "ValueMate for pricing teams",
+      "accroche": "Your dashboards, in three sentences."
+    },
+    "qui-nous-sommes": {
+      "titre": "Who we are: pricing and AI experts | ValueMate",
+      "description": "ValueMate was born at The Pricing Club, which gathers more than 7,000 professionals in Europe, together with artificial intelligence experts.",
+      "nav": "Who we are",
+      "partageAlt": "The ValueMate team and The Pricing Club",
+      "accroche": "Pricing rarely fails on paper."
+    },
+    "demo": {
+      "titre": "Demo and contact: 30 minutes to see ValueMate",
+      "description": "Book a 30-minute meeting, watch a real conversation with Pricie or write to us.",
+      "nav": "Demo and contact",
+      "partageAlt": "Book a ValueMate demo",
+      "accroche": "Thirty minutes, and you know."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "titre": "The right price, right when you quote.",
+      "texte": "ValueMate is the AI agent your sales teams have been waiting for. They talk to it, and it recommends the price that follows your pricing policy.",
+      "essayer": "Try the microphone",
+      "info": "30 minutes, in the next few days",
+      "question": "He wants 12% off…",
+      "ecoute": "Pricie is listening",
+      "conseillee": "Stay at",
+      "alt": "A salesperson seen from behind at a pale table, an orange folder in front of him"
+    }
+  },
+  "moment": {
+    "titre": "Hold the mic.",
+    "intro": "Set the discount, pick a question and keep your finger down. Pricie answers, and the quote corrects itself.",
+    "devis": "Sample quote",
+    "devisNote": "Consulting and rollout",
+    "prix": "Quoted price",
+    "marge": "Margin",
+    "remise": "Discount given",
+    "cout": "It costs you",
+    "limite": "Your policy: {n}%",
+    "frais": "Incidental costs",
+    "pricie": "Pricie",
+    "role": "The ValueMate agent",
+    "voixOff": "Hear her voice",
+    "voixOn": "Mute her voice",
+    "bonjour": "Hi there, my name is Pricie. I have noticed a couple of ways you could improve this quote. Would you like some help?",
+    "choix": "Pick a question",
+    "q1": "Am I applying our pricing policy correctly?",
+    "q2": "Can I improve my margin without endangering the sale?",
+    "q3": "Am I missing anything on this quote?",
+    "r1non": "Not quite. At {d}%, you are beyond your policy, which stops at {l}% for this quote. Let me bring you back: you keep {g}.",
+    "r1oui": "Yes. At {d}%, you are within your policy, which stops at {l}% for this quote. Hold on to it.",
+    "r2": "Yes. Lower line 1 by 5%: it is quite price-sensitive. Raise three other lines by 20%: they are not. Your chances stay the same, your margin goes up.",
+    "r3": "One line is missing: incidental costs. It is typical on this type of quote. Adding it protects your margin.",
+    "micro": "Hold to talk",
+    "ecoute": "Pricie is listening…",
+    "relachez": "Release, she will answer",
+    "pense": "She is checking the quote…",
+    "parle": "Pricie is answering",
+    "encore": "Next question: hold the mic",
+    "finTitre": "{g} better on this quote",
+    "finTexte": "Three questions, and it is ready to go.",
+    "recommencer": "Start again",
+    "reprendre": "Hold to start again",
+    "tampon": "Ready to send",
+    "note": "Demonstration: your microphone stays off, nothing is recorded."
+  },
+  "constat": {
+    "chiffre": "83%",
+    "titre": "of your quotes leave money on the table.",
+    "texte": "Simply because your teams lack real-time pricing guidance.",
+    "alt": "One hundred quotes: 83 drop a coin, stacked on the table"
+  },
+  "gains": {
+    "titre": "What your teams get out of it.",
+    "g1": "+20 to 30%",
+    "g1t": "pricing compliance",
+    "g1d": "Your pricing rules leave the binder and reach the quotes.",
+    "g2": "+20 to 30 bps",
+    "g2t": "margin within 12 months",
+    "g2d": "One bps is a hundredth of a point. Thirty, across a whole turnover, is something you notice.",
+    "g3": "1 to 2 days",
+    "g3t": "saved per month",
+    "g3d": "Fewer hours digging through dashboards, more time to act.",
+    "politique": "your policy",
+    "mois": "12 months"
+  },
+  "equipes": {
+    "titre": "Two teams, one agent.",
+    "v": "Your sales teams",
+    "vt": "They are preparing a quote. They ask, and the recommendation comes right away.",
+    "vq": "How low can I go?",
+    "vr": "Down to 6%. No further.",
+    "vl": "While quoting",
+    "p": "Your pricing team",
+    "pt": "Too many dashboards, and it starts again every month. ValueMate sums them up.",
+    "pl": "Every month",
+    "p1": "Sales: +5%",
+    "p2": "Profit: +9%",
+    "p3": "One region slows down"
+  },
+  "outils": {
+    "titre": "ValueMate plugs into what you have.",
+    "texte": "Your tools stay in place. ValueMate is their extension.",
+    "fCrm": "Your CRM",
+    "fBi": "Your BI",
+    "fPrix": "Your pricing software",
+    "fExcel": "Your Excel files",
+    "fRien": "None of the above?",
+    "nCrm": "Salesforce, HubSpot, monday.com, Copper, Airtable, Notion",
+    "nBi": "Power BI, Tableau, Looker, QlikView, Domo",
+    "nPrix": "Vendavo, Pricefx, PROS, Zilliant, Syncron, Open Pricer, Vistex and others",
+    "nExcel": "Your past transactions or quotes are enough to get started.",
+    "nRien": "We write its job description with you, and ValueMate works without data."
+  },
+  "demarche": {
+    "titre": "Before she starts, she gets a job description.",
+    "e1": "A workshop with you",
+    "e1t": "Our pricing experts adapt ValueMate to your needs.",
+    "e2": "Your rules, your templates",
+    "e2t": "Pricing policy, data sources, document templates.",
+    "e3": "A trial",
+    "e3t": "We test and learn, with you or your test users.",
+    "e4": "The whole team",
+    "e4t": "Full-scale rollout, once everything is right.",
+    "fiche": "Job description",
+    "f0": "Pricie, ValueMate agent",
+    "f1": "Mission",
+    "f1v": "Help every salesperson set the right price",
+    "f2": "Rules",
+    "f2v": "Your pricing policy, your templates",
+    "f3": "Trial period",
+    "f3v": "With your test users",
+    "f4": "Start",
+    "f4v": "All your sales teams",
+    "tampon": "Welcome",
+    "alt": "A workshop table covered with blank blue, white and orange cards",
+    "club": "Need more pricing help? Our partners from The Pricing Club can join in."
+  },
+  "faq": {
+    "titre": "Your questions, cake included.",
+    "q1": "Does ValueMate replace my pricing software?",
+    "r1": "No. Your software remains essential to produce the recommendations you have defined. ValueMate helps your sales teams understand them and apply them more often. Without software, it relays the pricing policy you have set, or gives your sales teams their first pricing insights.",
+    "q2": "Can it work even if I have no good data source?",
+    "r2": "Yes. Excel files of past transactions or quotes are enough for it to understand how your clients accept your prices. And if you have none, our experts write its job description with you, so that its recommendations are valuable even without data.",
+    "q3": "Do you provide pricing guidance?",
+    "r3": "Yes. We are pricing experts, with operational and consulting experience. We always start with a workshop. If you need more, we help you directly or with our partners from The Pricing Club.",
+    "q4": "Will it be customised to fit our needs?",
+    "r4": "Yes. After the workshop, ValueMate is customised, then tested with you or your test users, before it is rolled out at scale.",
+    "q5": "Can ValueMate bake a nice chocolate cake?",
+    "r5": "Very good point, thank you for asking! Not for now. But who knows what AI will be able to do tomorrow…"
+  },
+  "appel": {
+    "titre": "The best way to convince you is to show you.",
+    "texte": "Thirty minutes, in the next few days.",
+    "alt": "Two empty armchairs, one blue and one orange, facing each other around a small table"
+  },
+  "com": {
+    "titre": "Your client wants a price. Your sales team has it.",
+    "texte": "While quoting, they ask their question out loud. ValueMate answers right away, based on your pricing policy.",
+    "info": "+30% pricing compliance in 3 months",
+    "alt": "A saleswoman seen from behind crosses a glass lobby, an orange folder under her arm",
+    "bq": "How low can I go?",
+    "br": "6%, no further.",
+    "pile": {
+      "titre": "You give them analytics. They need one sentence.",
+      "texte": "Your teams have no time to draw insights from your reports. Pricing compliance stays low, and money is left on the table.",
+      "phrase": "“Stay at 6%, and add the training.”",
+      "r1": "Margin by segment",
+      "r2": "Discounts this month",
+      "r3": "Price sensitivity",
+      "r4": "Quotes won",
+      "r5": "Pricing policy"
+    },
+    "dial": {
+      "titre": "A real conversation, almost word for word.",
+      "texte": "These exchanges come from the demonstration video. You can listen to all of it.",
+      "lien": "Watch the video, 2 min 16",
+      "alt": "A man seen from behind, near a window, speaks to the phone he holds in front of him",
+      "m1": "How can I improve my margin without endangering my sale?",
+      "p1": "Reduce line 1 by 5%: it is quite price-sensitive. At the same time, raise three other lines by about 20%. Your chances of winning do not change, your margin does.",
+      "m2": "Am I missing anything on that quote?",
+      "p2": "Yes, you might be missing an important line. It is typical in these situations, and adding it will protect your margin.",
+      "m3": "How does it compare to similar ones that won in the past?",
+      "p3": "In terms of margin, this one is in the bottom 20%. With this customer, we win nine times out of ten, usually at higher margins. There is room for improvement.",
+      "bas": "low margin",
+      "haut": "high margin",
+      "ici": "this quote"
+    },
+    "axe": {
+      "titre": "Three months to see it, twelve to count it.",
+      "a0": "From day one",
+      "a0t": "More engaged sales people",
+      "a3": "3 months",
+      "a3t": "+30% pricing compliance",
+      "a12": "12 months",
+      "a12t": "+20 to 30 bps of margin"
+    },
+    "fin": {
+      "titre": "What about your pricing team?",
+      "texte": "They get one day back every month.",
+      "lien": "See what they gain"
+    }
+  },
+  "pri": {
+    "titre": "Your dashboards, in three sentences.",
+    "texte": "ValueMate reads your data, extracts what matters and tells you in plain words.",
+    "info": "1 day per month saved in analysis time",
+    "s0": "Your 3 key insights this quarter",
+    "s1": "Sales are up 5%, due to the customer acquisition campaign on the SMB segment.",
+    "s2": "Overall profit is up 9%, due to the price increase on Asia-Pacific customers.",
+    "s3": "North America is the region with the slowest growth.",
+    "alt": "A wall of drawn dashboards",
+    "mois": {
+      "titre": "And next month, it starts all over again.",
+      "texte": "A lot of data, too many dashboards and not enough time to analyse them. Every month. ValueMate gives you one day back each time.",
+      "avant": "analysis",
+      "rendu": "1 day back",
+      "lettres": "J F M A M J J A S O N D"
+    },
+    "modele": {
+      "titre": "The synthesis, in your template.",
+      "texte": "ValueMate writes its recommendations in your PowerPoint. Try it: pick your company colour.",
+      "choix": "Your template colour",
+      "c1": "Blue",
+      "c2": "Green",
+      "c3": "Red",
+      "c4": "Purple",
+      "c5": "Black",
+      "logo": "Your logo",
+      "dtitre": "Quarterly synthesis",
+      "d1": "Sales +5%, driven by SMBs",
+      "d2": "Profit +9%, price effect in Asia-Pacific",
+      "d3": "To watch: North America",
+      "page": "1 / 12"
+    },
+    "creuse": {
+      "titre": "You ask why. ValueMate digs.",
+      "texte": "One question leads to another: the analysis opens up, level by level.",
+      "q1": "Why is profit going up?",
+      "q2": "What is changing in Asia-Pacific?",
+      "q3": "Start over",
+      "r0": "Profit is up 9% this quarter.",
+      "r1": "Almost all of it comes from Asia-Pacific.",
+      "r2": "The price increase went through, and volumes held.",
+      "n0": "Last quarter|This quarter",
+      "n1": "Europe|North America|Asia-Pacific|Others",
+      "n2": "Volume effect|Price effect",
+      "note": "Illustrative example"
+    },
+    "gain": {
+      "titre": "Less analysis, more action.",
+      "g1": "1 day",
+      "g1t": "per month saved in analysis time",
+      "g2": "+20 to 30 bps",
+      "g2t": "of margin in 12 months, through quick wins",
+      "g3": "Time",
+      "g3t": "to implement what you have decided"
+    },
+    "fin": {
+      "texte": "Thirty minutes to watch the synthesis happen before your eyes."
+    }
+  },
+  "qui": {
+    "titre": "Pricing rarely fails on paper.",
+    "texte": "It fails at implementation. At The Pricing Club, we have seen it in the vast majority of projects. That is where ValueMate comes from.",
+    "info": "More than 7,000 pricing professionals in Europe",
+    "points": "7,000 dots, one per Club member, gathered in the ValueMate logo",
+    "action": "Meet the team",
+    "alliance": {
+      "titre": "Two trades in conversation.",
+      "a": "Pricing",
+      "at": "Cutting-edge pricing methodologies, operational and consulting experience.",
+      "b": "Artificial intelligence",
+      "bt": "Experts who bring the latest advances in AI.",
+      "ab": "ValueMate"
+    },
+    "equipe": {
+      "titre": "The people who answer you.",
+      "malik": "Founder",
+      "didier": "Chief Solution Officer",
+      "ecrire": "Write to him",
+      "rdv": "Book a meeting",
+      "pricie": "The ValueMate agent",
+      "essayer": "Talk to her"
+    },
+    "club": {
+      "titre": "The Pricing Club",
+      "texte": "ValueMate was born here, among more than 7,000 pricing professionals across Europe. Their experts can join your project when you need them.",
+      "lien": "Visit the Club’s website"
+    }
+  },
+  "demo": {
+    "titre": "Thirty minutes, and you know.",
+    "texte": "The best way to convince you is to show you. Pick a slot in the next few days.",
+    "action": "Pick a slot",
+    "info": "Didier Vrignaud’s online calendar",
+    "min": "min",
+    "alt": "A pale desk in the morning, a steaming orange cup next to a closed laptop",
+    "video": {
+      "titre": "Not now? Listen to Pricie.",
+      "texte": "A real conversation about a real quote.",
+      "lire": "Play the video, 2 min 16",
+      "chap": "Jump to",
+      "c1": "Meeting Pricie",
+      "c2": "Improving the margin",
+      "c3": "The missing line",
+      "c4": "Quotes already won"
+    },
+    "form": {
+      "titre": "Or write to us.",
+      "texte": "We will make sure to answer quickly.",
+      "prenom": "First name",
+      "nom": "Last name",
+      "email": "E-mail",
+      "entreprise": "Company",
+      "fonction": "Job title",
+      "sujet": "This is for",
+      "s1": "My sales teams",
+      "s2": "My pricing team",
+      "s3": "Both",
+      "message": "Your message",
+      "donnees": "Your data is only used to answer you. Privacy policy: to be completed.",
+      "envoyer": "Send",
+      "b0": "Hello Didier,",
+      "b1": "this is {p}",
+      "b2": "from {e}",
+      "b3": "Your message writes itself here.",
+      "didier": "Didier Vrignaud will answer you"
+    }
+  },
+  "introuvable": {
+    "titre": "This page went to bake a cake.",
+    "texte": "This address does not exist. The right price, however, is still here.",
+    "retour": "Back to the home page",
+    "sauter": "Flip it"
+  }
+}

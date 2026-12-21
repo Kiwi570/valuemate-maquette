@@ -1,0 +1,112 @@
+{
+  "client": "ValueMate",
+  "activite": "services-b2b",
+  "direction": "Tenez le micro",
+  "date": "2026-12-18T14:33:18.913Z",
+  "images": [
+    {
+      "nom": "grok/accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "Accueil",
+      "emplacement": "Ouverture, dans la grande bulle du logo",
+      "role": "carte-service",
+      "format": "1:1",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Over-the-shoulder view of a salesperson in a navy jacket seen strictly from behind, sitting at a pale wooden table opposite a client who is completely out of focus in the background, a closed vivid orange folder lying on the table between them, pale sky-blue wall, the moment just before an answer is given, square composition, subject slightly right of centre. Square composition, aspect ratio 1:1, subject centered, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/commerciaux-ouverture",
+      "fichier": "commerciaux-ouverture.jpg",
+      "page": "Commerciaux",
+      "emplacement": "Ouverture plein cadre (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "A saleswoman in a navy coat seen strictly from behind, walking through a tall bright glass lobby towards a meeting, a slim vivid orange folder under her arm, long soft morning shadows on a pale floor, pale blue sky behind the glass, she stands in the right third of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/commerciaux-ouverture",
+      "fichier": "commerciaux-ouverture-mobile.jpg",
+      "page": "Commerciaux",
+      "emplacement": "Ouverture plein cadre (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "A saleswoman in a navy coat seen strictly from behind, walking through a tall bright glass lobby towards a meeting, a slim vivid orange folder under her arm, long soft morning shadows on a pale floor, pale blue sky behind the glass, she stands in the right third of the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/commerciaux-voix",
+      "fichier": "commerciaux-voix.jpg",
+      "page": "Commerciaux",
+      "emplacement": "Entre deux rendez-vous",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "texte parasite",
+        "visages"
+      ],
+      "consigne": "A man in a light blue shirt seen from behind and slightly to the side, standing by a tall window in a quiet office corridor between two meetings, speaking towards a plain phone he holds flat in front of him, the phone seen from its plain back, a vivid orange notebook under his other arm, blurred pale blue sky outside. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-atelier",
+      "fichier": "accueil-atelier.jpg",
+      "page": "Accueil",
+      "emplacement": "La démarche, l’atelier de départ",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "visages"
+      ],
+      "consigne": "Top-down view of a pale wooden workshop table, blank sky-blue and white paper cards arranged in neat rows, one single vivid orange blank card placed among them, two pencils, a glass of water casting a soft caustic shadow, the sleeves of two people entering from opposite edges of the frame. Landscape composition, aspect ratio 3:2. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/accueil-appel",
+      "fichier": "accueil-appel.jpg",
+      "page": "Accueil",
+      "emplacement": "Grand appel final",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Two empty chairs, one navy and one vivid orange, facing each other across a small round pale wooden table with two glasses of water, next to a large window with a clear pale blue sky, as if a short conversation were about to begin, chairs in the right half of the frame, the left half is a plain pale sky-blue wall. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/demo-ouverture",
+      "fichier": "demo-ouverture.jpg",
+      "page": "Démo et contact",
+      "emplacement": "Ouverture, à droite du rendez-vous",
+      "role": "carte-service",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "texte parasite"
+      ],
+      "consigne": "A tidy pale wooden desk in front of a pale sky-blue wall, a closed plain laptop, a vivid orange coffee cup with a thin curl of steam, a plain navy notebook, soft diagonal window light, portrait composition with the objects in the lower half. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, bright, confident and quietly cheerful mood, palette of pale sky blue, deep navy and white, with one single small vivid orange object in the frame, clear natural morning light from a large window, tactile pale wood, matte paper and brushed glass, set in a bright contemporary office with pale sky-blue walls on a clear morning, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

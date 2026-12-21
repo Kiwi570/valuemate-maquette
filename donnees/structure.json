@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ValueMate",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "url": "https://valuemate-maquette.vercel.app/",
+  "description": { "fr": "Agent IA qui donne aux équipes commerciales des recommandations de prix en temps réel, selon la politique tarifaire de l’entreprise.", "en": "AI agent that gives sales teams real-time pricing recommendations, based on the company’s pricing policy." },
+  "author": { "@type": "Organization", "name": "ValueMate", "email": "didier.vrignaud@valuemate.tech" }
+}
