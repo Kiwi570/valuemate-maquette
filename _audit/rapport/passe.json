@@ -1,13 +1,13 @@
 {
- "id": "20261218-173651-standard",
- "date": "2026-12-18T16:59:02.776Z",
- "date_locale": "2026-12-18T17:59:02+01:00",
- "niveau": "standard",
+ "id": "20261219-000755-complet",
+ "date": "2026-12-18T23:45:58.709Z",
+ "date_locale": "2026-12-19T00:45:58+01:00",
+ "niveau": "complet",
  "pages": "toutes",
  "etapes": "toutes",
  "version": "1",
  "echecs": 0,
- "aRegarder": 8,
+ "aRegarder": 14,
  "nonLances": 1,
  "manquants": 0,
  "statut": "complet"

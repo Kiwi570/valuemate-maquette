@@ -1,7 +1,7 @@
 {
   "projet": "valuemate-maquette",
-  "client": "Nom du client",
-  "siteActuel": "site-actuel-du-client.fr",
+  "client": "ValueMate",
+  "siteActuel": "www.valuemate.tech",
   "fuseau": "Europe/Paris",
   "versions": [
     {
@@ -89,14 +89,16 @@
         {
           "etape": "validation : audit complet",
           "budget": 0,
-          "debut": "",
-          "fin": ""
+          "debut": "2026-12-19T00:07:55+01:00",
+          "fin": "2026-12-19T00:46:16+01:00",
+          "horloge": true
         },
         {
           "etape": "validation : ajout à la bibliothèque",
           "budget": 0,
-          "debut": "",
-          "fin": ""
+          "debut": "2026-12-19T00:46:16+01:00",
+          "fin": "2026-12-21T16:34:57+01:00",
+          "horloge": true
         },
         {
           "etape": "construction : pages d'onglet (suite)",
@@ -139,8 +141,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 11,
-        "passes": 11,
-        "minutesDePasses": 82,
+        "passes": 12,
+        "minutesDePasses": 120,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -314,6 +316,19 @@
             "minutes": 22.2,
             "echecs": 0,
             "aRegarder": 8,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261219-000755-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-19T00:07:55+01:00",
+            "fin": "2026-12-19T00:45:58+01:00",
+            "minutes": 38.1,
+            "echecs": 0,
+            "aRegarder": 14,
             "statut": "complet",
             "parControle": {}
           }
