@@ -8,7 +8,7 @@ Adresse prévue : https://valuemate-maquette.vercel.app
 | Accueil | `/` · `/en` | Le logo devient une fenêtre sur une scène de vente ; puis le moment « Tenez le micro » |
 | Commerciaux | `/commerciaux` | Photo plein cadre, question et réponse en bulles |
 | Équipe pricing | `/equipe-pricing` | Écran partagé : mur de tableaux de bord et trois phrases |
-| Qui nous sommes | `/qui-nous-sommes` | 7 000 points réunis dans le logo |
+| Qui nous sommes | `/qui-nous-sommes` | 7 000 points réunis dans le logo ; la table du Club dessinée |
 | Démo et contact | `/demo` | Le cadran de trente minutes |
 | 404 | toute adresse inconnue | La crêpe |
 
@@ -41,5 +41,5 @@ Adresse prévue : https://valuemate-maquette.vercel.app
 ## À la mise en ligne définitive
 - Retirer : `noindex` dans les pages et dans `vercel.json`, la mention « Maquette » du pied de page, les mentions « à compléter ».
 - Brancher le formulaire (il est simulé : rien n'est envoyé).
-- **Garder la mention « Illustration générée »** sur les photos d'ambiance (créées avec Grok). Crédits à reporter : accueil (ouverture, atelier, fauteuils), Commerciaux (hall, téléphone), Qui nous sommes (fauteuils), Démo (bureau).
+- **Garder la mention « Illustration générée »** sur les photos d'ambiance (créées avec Grok). Crédits à reporter : accueil (ouverture, atelier, fauteuils), Commerciaux (hall, téléphone), Démo (bureau).
 - L'image d'ouverture de l'accueil a été retouchée : un personnage flou effacé du fond, netteté reprise.

@@ -1,0 +1,367 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-ouverture-1168.webp",
+      "poids": 42096,
+      "sujet": {
+        "x": 787,
+        "y": 176,
+        "l": 413,
+        "h": 454
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "accueil",
+      "langue": "en",
+      "fichier": "assets/partage/accueil-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-ouverture-1168.webp",
+      "poids": 44523,
+      "sujet": {
+        "x": 787,
+        "y": 176,
+        "l": 413,
+        "h": 454
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "commerciaux",
+      "langue": "fr",
+      "fichier": "assets/partage/commerciaux-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/commerciaux-ouverture-1280.webp",
+      "poids": 47238,
+      "sujet": {
+        "x": 600,
+        "y": 175,
+        "l": 600,
+        "h": 385
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "commerciaux",
+      "langue": "en",
+      "fichier": "assets/partage/commerciaux-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/commerciaux-ouverture-1280.webp",
+      "poids": 47289,
+      "sujet": {
+        "x": 600,
+        "y": 175,
+        "l": 600,
+        "h": 385
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "demo",
+      "langue": "fr",
+      "fichier": "assets/partage/demo-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/demo-ouverture-1168.webp",
+      "poids": 48529,
+      "sujet": {
+        "x": 600,
+        "y": 216,
+        "l": 573,
+        "h": 414
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "demo",
+      "langue": "en",
+      "fichier": "assets/partage/demo-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/demo-ouverture-1168.webp",
+      "poids": 48299,
+      "sujet": {
+        "x": 600,
+        "y": 216,
+        "l": 573,
+        "h": 414
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "equipe-pricing",
+      "langue": "fr",
+      "fichier": "assets/partage/equipe-pricing-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-atelier-1168.webp",
+      "poids": 57906,
+      "sujet": {
+        "x": 600,
+        "y": 57,
+        "l": 600,
+        "h": 544
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "equipe-pricing",
+      "langue": "en",
+      "fichier": "assets/partage/equipe-pricing-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-atelier-1168.webp",
+      "poids": 56654,
+      "sujet": {
+        "x": 600,
+        "y": 57,
+        "l": 600,
+        "h": 544
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "qui-nous-sommes",
+      "langue": "fr",
+      "fichier": "assets/partage/qui-nous-sommes-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-appel-1280.webp",
+      "poids": 51689,
+      "sujet": {
+        "x": 600,
+        "y": 315,
+        "l": 600,
+        "h": 245
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "qui-nous-sommes",
+      "langue": "en",
+      "fichier": "assets/partage/qui-nous-sommes-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-appel-1280.webp",
+      "poids": 46760,
+      "sujet": {
+        "x": 600,
+        "y": 315,
+        "l": 600,
+        "h": 245
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

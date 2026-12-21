@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,15 +38,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/gabarito.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Gabarito';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Gabarito repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Instrument repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#e6f2f9">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -118,6 +118,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <main id="contenu" tabindex="-1">
 <section class="fond-nuit points-s" id="debut">
   <canvas class="points" data-points data-effet="sept-mille-points" data-iris-centre data-visuel role="img" aria-label="7 000 points, un par membre du Club, réunis dans le logo ValueMate"></canvas>
+  <svg class="marque points-repli" viewBox="139 116 304 314" aria-hidden="true" focusable="false" data-visuel><g fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg>
   <div class="conteneur points-texte">
     <h1 data-anime="lignes">Le pricing échoue rarement sur le papier.</h1>
     <p class="chapo masque-ecran-bas" data-anime style="--delai:.12s">Il échoue à la mise en œuvre. Au Club du Pricing, nous l’avons constaté sur la très grande majorité des projets. ValueMate est né de là.</p>
@@ -143,11 +144,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="club conteneur section" id="club">
-  <figure class="media club-photo" data-grok data-fx="parallaxe" style="--cadrage:80% 50%">
-  <picture>
-    <img src="/assets/images/grok/accueil-appel-1280.webp" srcset="/assets/images/grok/accueil-appel-640.webp 640w, /assets/images/grok/accueil-appel-1280.webp 1280w, /assets/images/grok/accueil-appel-1920.webp 1920w" sizes="(max-width: 900px) 100vw, 56vw" alt="Deux fauteuils vides, un bleu et un orange, face à face autour d’une petite table" width="1280" height="720" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
+  <div class="table-club" data-jouer data-effet="table-du-club" data-visuel role="img" aria-label="Une table de travail vue de dessus : votre équipe, ValueMate et des experts du Club du Pricing prennent place autour"><svg class="ct-dessin" viewBox="0 0 600 460" aria-hidden="true" focusable="false"><circle class="ct-table" cx="300" cy="230" r="124"/><g class="ct-feuille" transform="translate(238 190) rotate(-14)"><rect x="-22" y="-28" width="44" height="56" rx="6"/><path d="M-13 -14h26M-13 -3h18M-13 8h22"/></g><g class="ct-feuille" transform="translate(344 264) rotate(12)"><rect x="-22" y="-28" width="44" height="56" rx="6"/><path d="M-13 -14h26M-13 -3h18M-13 8h22"/></g><g class="ct-feuille" transform="translate(270 288) rotate(6)"><rect x="-22" y="-28" width="44" height="56" rx="6"/><path d="M-13 -14h26M-13 -3h18M-13 8h22"/></g><g class="ct-place" transform="translate(300.0 48.0) rotate(0)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/></g><g class="ct-place" transform="translate(428.7 101.3) rotate(45)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/><g class="ct-p ct-p--expert" style="--k:3"><ellipse cx="0" cy="-4" rx="31" ry="19"/><circle cx="0" cy="12" r="15"/></g></g><g class="ct-place" transform="translate(482.0 230.0) rotate(90)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/><g class="ct-p ct-p--expert" style="--k:4"><ellipse cx="0" cy="-4" rx="31" ry="19"/><circle cx="0" cy="12" r="15"/></g></g><g class="ct-place" transform="translate(428.7 358.7) rotate(135)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/><g class="ct-p ct-p--expert" style="--k:5"><ellipse cx="0" cy="-4" rx="31" ry="19"/><circle cx="0" cy="12" r="15"/></g></g><g class="ct-place" transform="translate(300.0 412.0) rotate(180)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/></g><g class="ct-place" transform="translate(171.3 358.7) rotate(225)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/><g class="ct-p ct-p--equipe" style="--k:0"><ellipse cx="0" cy="-4" rx="31" ry="19"/><circle cx="0" cy="12" r="15"/></g></g><g class="ct-place" transform="translate(118.0 230.0) rotate(270)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/><g class="ct-p ct-p--equipe" style="--k:1"><ellipse cx="0" cy="-4" rx="31" ry="19"/><circle cx="0" cy="12" r="15"/></g></g><g class="ct-place" transform="translate(171.3 101.3) rotate(315)"><rect class="ct-dos" x="-31" y="-38" width="62" height="13" rx="6.5"/><rect class="ct-siege" x="-29" y="-27" width="58" height="52" rx="17"/><g class="ct-p ct-p--equipe" style="--k:2"><ellipse cx="0" cy="-4" rx="31" ry="19"/><circle cx="0" cy="12" r="15"/></g></g></svg>
+    <div class="ct-centre" aria-hidden="true"><svg class="marque ct-marque" viewBox="139 116 304 314" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"><g class="marque-a"><path d="M149 348V142a16 16 0 0 1 16-16H327a16 16 0 0 1 16 16V289a16 16 0 0 1-16 16H198Z"/></g><g class="marque-b"><path d="M433 420V214a16 16 0 0 0-16-16H255a16 16 0 0 0-16 16V361a16 16 0 0 0 16 16H384Z"/></g></g></svg><span class="barres ct-voix" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></span></div>
+    <span class="ct-chip ct-chip--equipe" aria-hidden="true">Votre équipe</span>
+    <span class="ct-chip ct-chip--experts" aria-hidden="true">Les experts du Club</span>
+  </div>
   <div class="club-texte">
     <h2 data-anime="lignes">Le Club du Pricing</h2>
     <p class="chapo" data-anime>ValueMate est né ici, parmi plus de 7 000 professionnels du pricing à travers l’Europe. Leurs experts peuvent rejoindre votre projet quand vous en avez besoin.</p>

@@ -1,7 +1,7 @@
 /* Le moment de l'accueil : « Tenez le micro ».
    Le visiteur règle la remise d'un devis, choisit une question, garde le doigt sur le micro. Pricie répond, le devis se corrige.
    Le micro de l'appareil n'est jamais utilisé : la question s'écrit pendant que le bouton est tenu. */
-import { boucle, etat } from './socle/index.js?v=1';
+import { boucle, etat } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 

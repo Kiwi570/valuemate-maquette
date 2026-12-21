@@ -1,5 +1,5 @@
 /* Petites animations de l'accueil. Chacune se joue une fois, quand sa section entre à l'écran. */
-import { boucle } from './socle/index.js?v=1';
+import { boucle } from './socle/index.js?v=2';
 
 const gsap = window.gsap, ST = window.ScrollTrigger;
 

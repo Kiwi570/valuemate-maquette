@@ -1,0 +1,20 @@
+{
+ "id": "20261221-174607-complet-partiel",
+ "date": "2026-12-21T17:02:21.569Z",
+ "date_locale": "2026-12-21T18:02:21+01:00",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "ouverture",
+  "mesures",
+  "films",
+  "ecran"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

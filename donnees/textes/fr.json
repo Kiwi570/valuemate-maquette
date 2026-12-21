@@ -293,7 +293,14 @@
       "n0": "Trimestre précédent|Ce trimestre",
       "n1": "Europe|Amérique du Nord|Asie-Pacifique|Autres",
       "n2": "Effet volume|Effet prix",
-      "note": "Exemple illustratif"
+      "note": "Exemple illustratif",
+      "f0": "Le profit",
+      "f1": "Par région",
+      "f2": "Asie-Pacifique",
+      "t0": "+9 %",
+      "t1": "presque tout",
+      "t2": "la hausse de prix",
+      "fil": "Chemin de l’analyse"
     },
     "gain": {
       "titre": "Moins d’analyse, plus d’action.",
@@ -334,7 +341,10 @@
     "club": {
       "titre": "Le Club du Pricing",
       "texte": "ValueMate est né ici, parmi plus de 7 000 professionnels du pricing à travers l’Europe. Leurs experts peuvent rejoindre votre projet quand vous en avez besoin.",
-      "lien": "Visiter le site du Club"
+      "lien": "Visiter le site du Club",
+      "equipe": "Votre équipe",
+      "experts": "Les experts du Club",
+      "alt": "Une table de travail vue de dessus : votre équipe, ValueMate et des experts du Club du Pricing prennent place autour"
     }
   },
   "demo": {

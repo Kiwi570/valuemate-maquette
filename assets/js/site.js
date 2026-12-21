@@ -1,8 +1,8 @@
 /* ValueMate : effets propres au projet. Le socle gère l'ouverture, les transitions, l'en-tête, les mesures et les effets posés par attributs. */
-import { demarrer, versObjet, quand } from './socle/index.js?v=1';
-import { moment } from './moment.js?v=1';
-import { accueil } from './accueil.js?v=1';
-import { pages, lancerCadran } from './pages.js?v=1';
+import { demarrer, versObjet, quand } from './socle/index.js?v=2';
+import { moment } from './moment.js?v=2';
+import { accueil } from './accueil.js?v=2';
+import { pages, lancerCadran } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const existe = (s) => document.querySelector(s);

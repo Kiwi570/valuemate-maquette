@@ -1,6 +1,6 @@
 /* Effets propres aux pages intérieures. Chaque fonction ne fait rien si sa section n'est pas sur la page. */
-import { boucle } from './socle/index.js?v=1';
-import { unefois, sauter } from './accueil.js?v=1';
+import { boucle } from './socle/index.js?v=2';
+import { unefois, sauter } from './accueil.js?v=2';
 
 const gsap = window.gsap, ST = window.ScrollTrigger;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -11,7 +11,9 @@ function rapports() {
   const s = $('[data-rapports]'); if (!s) return;
   const f = $$('.rapport', s), p = $('.rapport-phrase', s), n = f.length;
   const tl = gsap.timeline({ scrollTrigger: { trigger: s, start: 'top 62%', end: 'bottom 66%', scrub: 0.6 } });
-  f.forEach((r, i) => tl.fromTo(r, { x: 0, y: 0, xPercent: (i - 2) * 38, yPercent: (i - 2) ** 2 * 4, rotation: (i - 2) * 8, scale: 1 }, { x: 0, y: 0, xPercent: (i - 2) * 3, yPercent: -14 + (i - 2) * 1.5, rotation: (i - 2) * 1.6, scale: 0.84, duration: 1, ease: 'power1.inOut' }, 0));
+  /* La pile se range au carré : seuls les bords des rapports du dessous dépassent, leurs titres s'effacent. */
+  f.forEach((r, i) => tl.fromTo(r, { x: 0, y: 0, xPercent: (i - 2) * 38, yPercent: (i - 2) ** 2 * 4, rotation: (i - 2) * 8, scale: 1 }, { x: 0, y: 0, xPercent: (i - 4) * 2.2, yPercent: -16 + (i - 4) * 2.2, rotation: (i - 4) * 2.4, scale: 0.88, duration: 1, ease: 'power1.inOut' }, 0));
+  tl.to(f.slice(0, -1).map((r) => r.firstElementChild), { autoAlpha: 0, duration: 0.25 }, 0.6);
   tl.fromTo(p, { scale: 0.2, x: 0, xPercent: -50, y: -150, autoAlpha: 0 }, { scale: 1, x: 0, xPercent: -50, y: 0, autoAlpha: 1, duration: 0.55, ease: 'back.out(1.6)' }, 0.72);
 }
 
@@ -58,12 +60,16 @@ function modele() {
 /* Chaque question ouvre la barre en cause en barres plus fines. */
 function creuser() {
   const g = $('[data-creuse]'), b = $('[data-creuser]'); if (!g || !b) return;
-  const niveaux = JSON.parse($('[data-creuse-textes]').textContent), boite = $('[data-creuse-barres]', g), rep = $('[data-creuse-reponse]');
+  const niveaux = JSON.parse($('[data-creuse-textes]').textContent), boite = $('[data-creuse-barres]', g), rep = $('[data-creuse-reponse]'), fil = $$('[data-creuse-fil] li', g);
   let n = 0;
   const poser = () => {
     const d = niveaux[n];
-    boite.replaceChildren(...d.noms.map((nom, i) => { const s = document.createElement('span'); s.style.setProperty('--h', `${d.hauteurs[i]}%`); if (i === d.vif) s.className = 'vif'; const x = document.createElement('i'), t = document.createElement('b'); t.textContent = nom; s.append(x, t); return s; }));
+    boite.replaceChildren(...d.noms.map((nom, i) => { const s = document.createElement('span'); s.style.setProperty('--h', `${d.hauteurs[i]}%`); if (i === d.vif) s.className = 'vif'; const x = document.createElement('i'), t = document.createElement('b'); t.textContent = nom; if (i === d.vif) { const e = document.createElement('em'); e.textContent = d.tag; x.append(e); } s.append(x, t); return s; }));
+    /* Le chemin de l'analyse : un niveau de plus à chaque question, le niveau en cours en orange. */
+    fil.forEach((li, k) => { li.hidden = k > n; li.classList.toggle('ici', k === n); });
     gsap.fromTo($$('i', boite), { scaleY: 0 }, { scaleY: 1, duration: 0.6, stagger: 0.07, ease: 'back.out(1.5)' });
+    gsap.fromTo($$('em', boite), { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.35, delay: 0.45 });
+    gsap.fromTo(fil[n], { autoAlpha: 0, x: -10 }, { autoAlpha: 1, x: 0, duration: 0.4 });
     rep.textContent = d.reponse; b.firstElementChild.textContent = d.question;
   };
   b.addEventListener('click', () => {

@@ -293,7 +293,14 @@
       "n0": "Last quarter|This quarter",
       "n1": "Europe|North America|Asia-Pacific|Others",
       "n2": "Volume effect|Price effect",
-      "note": "Illustrative example"
+      "note": "Illustrative example",
+      "f0": "Profit",
+      "f1": "By region",
+      "f2": "Asia-Pacific",
+      "t0": "+9%",
+      "t1": "almost all of it",
+      "t2": "the price increase",
+      "fil": "Path of the analysis"
     },
     "gain": {
       "titre": "Less analysis, more action.",
@@ -334,7 +341,10 @@
     "club": {
       "titre": "The Pricing Club",
       "texte": "ValueMate was born here, among more than 7,000 pricing professionals across Europe. Their experts can join your project when you need them.",
-      "lien": "Visit the Club’s website"
+      "lien": "Visit the Club’s website",
+      "equipe": "Your team",
+      "experts": "The Club’s experts",
+      "alt": "A work table seen from above: your team, ValueMate and experts from The Pricing Club take their seats around it"
     }
   },
   "demo": {
